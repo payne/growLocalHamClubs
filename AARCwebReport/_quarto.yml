@@ -1,0 +1,99 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "ideas/*.qmd"
+
+website:
+  title: "AARC Growth Report"
+  description: "How the Ak-Sar-Ben Amateur Radio Club can attract more active and younger members."
+  site-url: https://payne.github.io/growLocalHamClubs/AARCwebReport/
+  repo-url: https://github.com/payne/growLocalHamClubs
+  repo-subdir: AARCwebReport
+  repo-actions: [source, issue]
+  page-navigation: true
+  back-to-top-navigation: true
+  reader-mode: true
+  bread-crumbs: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: primary
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Ideas
+        href: ideas/index.qmd
+      - text: Costs
+        href: costs.qmd
+      - text: Cooperation
+        href: cooperation.qmd
+      - text: Downloads
+        href: downloads.qmd
+    right:
+      - text: "BARC report"
+        href: "../BARCwebReport/"
+      - icon: house
+        href: "../"
+        aria-label: All reports
+      - icon: github
+        href: https://github.com/payne/growLocalHamClubs
+        aria-label: GitHub
+  sidebar:
+    style: docked
+    collapse-level: 1
+    contents:
+      - section: Overview
+        contents:
+          - index.qmd
+          - club.qmd
+      - section: Ideas
+        href: ideas/index.qmd
+        contents:
+          - ideas/01-elmer-mentoring-bootcamp.qmd
+          - ideas/02-get-on-the-air-nights.qmd
+          - ideas/03-mesh-networking-gateway.qmd
+          - ideas/04-youth-licensing-and-dues.qmd
+          - ideas/05-school-stem-partnerships.qmd
+          - ideas/06-scouting-jota-kids-day.qmd
+          - ideas/07-grants.qmd
+          - ideas/08-pota-outings.qmd
+          - ideas/09-modern-communications.qmd
+          - ideas/10-meeting-format.qmd
+          - ideas/11-equipment-library.qmd
+          - ideas/12-build-nights.qmd
+          - ideas/13-collegiate-partnership.qmd
+          - ideas/14-metrics.qmd
+          - ideas/15-reactivate-lapsed-hams.qmd
+          - ideas/16-youth-leadership-yota.qmd
+      - section: Analysis
+        contents:
+          - costs.qmd
+          - cooperation.qmd
+      - section: Reference
+        contents:
+          - downloads.qmd
+          - sources.qmd
+          - method.qmd
+  page-footer:
+    left: "AARC Growth Report · 2026-12-24 · not an official club publication"
+    right:
+      - text: "BARC report"
+        href: "../BARCwebReport/"
+      - text: "Built with Quarto"
+        href: https://quarto.org
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    anchor-sections: true
+    format-links: false

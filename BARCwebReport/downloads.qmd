@@ -1,0 +1,34 @@
+---
+title: "Downloads"
+description: "The whole report, or any single idea, as a PDF."
+format: html
+---
+
+## Full report
+
+[<i class='bi bi-file-earmark-pdf'></i> BARC full report (PDF)](BARC-report.pdf){.btn .btn-primary .btn-lg}
+
+It includes the executive summary, club profile, every idea, the cost summary, AARC/BARC cooperation, and sources, with a table of contents.
+
+## Individual ideas
+
+| # | Idea | Download |
+|---:|---|---|
+| 1 | Finish the Website Move: One Current, Mobile-Friendly Front Door | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/01-modernize-website.pdf) · [Web](ideas/01-modernize-website.qmd) |
+| 2 | Recruit at Offutt AFB: Young, Technical, and Next Door | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/02-offutt-outreach.pdf) · [Web](ideas/02-offutt-outreach.qmd) |
+| 3 | Bellevue Public Schools, Bellevue University, and the Omaha STEM Ecosystem | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/03-schools-bellevue-university.pdf) · [Web](ideas/03-schools-bellevue-university.qmd) |
+| 4 | Turn the Radio Scouting Program into a Licensing Pipeline | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/04-scouts-to-licensees.pdf) · [Web](ideas/04-scouts-to-licensees.qmd) |
+| 5 | Elmer Program + New-Ham Bootcamp After Every Tech Class | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/05-elmer-bootcamp.pdf) · [Web](ideas/05-elmer-bootcamp.qmd) |
+| 6 | Deliver the Monthly Public POTA Outing (and Make It Family-Friendly) | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/06-public-pota.pdf) · [Web](ideas/06-public-pota.qmd) |
+| 7 | Farmers Markets, Sarpy County Fair, Parades: Demos That Capture Contacts | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/07-public-demos.pdf) · [Web](ideas/07-public-demos.qmd) |
+| 8 | Discord, Facebook, Short Video, and Hybrid Meetings | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/08-modern-communications.pdf) · [Web](ideas/08-modern-communications.qmd) |
+| 9 | Meeting Format, Timing, and Welcome | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/09-meeting-format.pdf) · [Web](ideas/09-meeting-format.qmd) |
+| 10 | MeshCore/Meshtastic as a Gateway (Shared With the Metro) | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/10-mesh-networking.pdf) · [Web](ideas/10-mesh-networking.qmd) |
+| 11 | Start an Equipment Loan Library | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/11-equipment-library.pdf) · [Web](ideas/11-equipment-library.qmd) |
+| 12 | Apply for ARRL Club Grants and ARDC Grants | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/12-grants.pdf) · [Web](ideas/12-grants.qmd) |
+| 13 | Measure the +5% Goal (and Member Age) | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/13-metrics.pdf) · [Web](ideas/13-metrics.qmd) |
+| 14 | Youth Leadership, Net Control, and YOTA Sponsorship | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/14-youth-leadership-yota.pdf) · [Web](ideas/14-youth-leadership-yota.qmd) |
+
+## Source files
+
+The markdown notes, Quarto sources and the session log are on [GitHub](https://github.com/payne/growLocalHamClubs).

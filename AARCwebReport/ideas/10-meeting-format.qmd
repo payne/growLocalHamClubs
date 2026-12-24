@@ -1,0 +1,13 @@
+---
+title: "Idea 10: Meeting Format & Timing for Working People and Families"
+description: "Make attending easy and worthwhile for people with jobs and kids. Estimated cost: $0."
+cost: "$0"
+order: 10
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](10-meeting-format.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../AARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea10.qmd >}}

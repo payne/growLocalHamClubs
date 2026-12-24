@@ -1,0 +1,7 @@
+---
+title: "AARC and BARC: Different Strengths, One Metro"
+description: "How the two clubs differ, how they can avoid stepping on each other, and how they can cooperate to grow the hobby."
+format: html
+---
+
+{{< include _partials/_cooperation.qmd >}}

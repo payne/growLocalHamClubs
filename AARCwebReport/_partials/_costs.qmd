@@ -1,0 +1,22 @@
+| # | Idea | Estimated cost |
+|---:|----------------------------------------------------------------|-------------------------------------------|
+| 1 | [Structured Elmer (Mentor) Program + "Ham Bootcamp"](ideas/01-elmer-mentoring-bootcamp.qmd) | $0–$300 / year |
+| 2 | [Get-On-The-Air (GOTA) Operating Nights](ideas/02-get-on-the-air-nights.qmd) | $0–$500 / year |
+| 3 | [MeshCore / Meshtastic as a Gateway for Younger Makers](ideas/03-mesh-networking-gateway.qmd) | $300–$900 one-time |
+| 4 | [Make Youth & Students Free; Push Youth Licensing](ideas/04-youth-licensing-and-dues.qmd) | $0–$200 / year |
+| 5 | [School, STEM & Makerspace Partnerships (incl. ARISS)](ideas/05-school-stem-partnerships.qmd) | $0–$2,000 |
+| 6 | [Scouting: JOTA, Radio Merit Badge, Kids Day](ideas/06-scouting-jota-kids-day.qmd) | $0–$200 / year |
+| 7 | [Apply for ARRL Club Grants and ARDC Grants](ideas/07-grants.qmd) | $0 cash |
+| 8 | [Scheduled, Family-Friendly POTA Outings](ideas/08-pota-outings.qmd) | $0–$800 |
+| 9 | [Discord, Hybrid Meetings, Short-Form Video](ideas/09-modern-communications.qmd) | $0–$450 / year |
+| 10 | [Meeting Format & Timing for Working People and Families](ideas/10-meeting-format.qmd) | $0 |
+| 11 | [Expand the Equipment Loan Library](ideas/11-equipment-library.qmd) | $500–$1,500 one-time (grant-fundable) |
+| 12 | [Build Nights / Kit Building](ideas/12-build-nights.qmd) | $0–$600 / year (mostly self-funding) |
+| 13 | [College Club Partnership (UNO, Creighton, MCC, UNL)](ideas/13-collegiate-partnership.qmd) | $0–$500 |
+| 14 | [Measure It: Age, Activity, and Retention Metrics](ideas/14-metrics.qmd) | $0 |
+| 15 | [Re-activate Inactive Local Licensees](ideas/15-reactivate-lapsed-hams.qmd) | $50–$400 / year |
+| 16 | [Youth Leadership + YOTA Camp Sponsorship](ideas/16-youth-leadership-yota.qmd) | $0–$1,200 / year |
+
+::: {.callout-warning title="About these numbers"}
+These are **planning estimates**, based on typical 2025–2026 retail prices and on program fees cited in each idea. They are not vendor quotes. Several of the larger items (school/ARISS gear, the loaner library, youth camp sponsorship) are good fits for ARRL Club Grants or ARDC grants, which can bring the club's own cost close to zero.
+:::

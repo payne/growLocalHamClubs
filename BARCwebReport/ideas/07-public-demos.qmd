@@ -1,0 +1,13 @@
+---
+title: "Idea 7: Farmers Markets, Sarpy County Fair, Parades: Demos That Capture Contacts"
+description: "Make BARC's planned public demos produce sign-ups, not just conversations. Estimated cost: $150–$600 one-time, ~$50/yr after."
+cost: "$150–$600 one-time, ~$50/yr after"
+order: 7
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](07-public-demos.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../BARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea07.qmd >}}

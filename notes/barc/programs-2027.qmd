@@ -1,0 +1,170 @@
+BARC meets 11 times in 2027 (3rd Thursday, no December meeting). As of 2026-12-24, three programs are on the [BARC calendar](https://bellevuearc.net/calendar/), and a fourth is planned:
+
+| Date | Program | Status |
+|---|---|---|
+| Jan 21 | Using Claude to inventory and program mesh and ham radios without vendor CPS (James W8ING) | Booked |
+| Feb 18 | *open* | |
+| Mar 18 | "What's going on with the League" (Todd KK0DX, ARRL Midwest Division Vice Director-elect) | Booked |
+| Apr 15 | NTS: National Traffic System, a hands-on activity (Dudley KD0NMD) | Booked, but the calendar lists **2027-04-18**, a Sunday. The 3rd Thursday is **April 15**. |
+| May 20 | *open* | |
+| Jun 17 | *open* | |
+| Jul 15 | *open* | |
+| Aug 19 | *open* | |
+| Sep 16 | *open* | |
+| Oct 21 | *open* | |
+| Nov 18 | *open* | |
+| TBD | **Panel: DMR, D-STAR, Fusion, P25 and M17** | Planned, not yet listed |
+
+That leaves **7 open slots** after the digital-voice panel. Below are about 90 candidate topics. Each carries tags for who it serves:
+
+- 🟢 newcomer-friendly
+- 🔧 hands-on
+- 🎓 youth and Scout appeal
+- 🚨 emcomm / public service
+- 🧪 technical deep dive
+- 🎤 guest speaker
+
+Programs that are hands-on and newcomer-friendly do double duty: they also serve the club's growth goals (see the Ideas section).
+
+## Digital modes and software
+
+1. **Hotspots and codeplugs night**, a follow-on to the digital-voice panel: bring a radio and leave with a working DMR/D-STAR/Fusion setup (Pi-Star/WPSD). 🔧🟢
+2. **M17 deep dive**: open-source digital voice, the Codec2 vocoder, and DIY modems and firmware. — [M17 Project](https://m17project.org/) 🧪
+3. **FT8/FT4 from zero**: install WSJT-X, set audio levels, and make a contact during the meeting. 🔧🟢
+4. **Winlink**: radio email when the internet is down; P2P, VARA, and gateways. — [Winlink](https://winlink.org/) 🚨🔧
+5. **JS8Call**: keyboard-to-keyboard messaging and store-and-forward on HF. 🧪
+6. **APRS from the ground up**: tracking, messaging, iGates, digipeaters, and a live map of members driving to the meeting. 🟢🎓
+7. **MeshCore vs. Meshtastic**: a Bellevue/Sarpy mesh build plan, tying in with AARC's Jan 8 MeshCore talk. 🔧🎓🟢
+8. **Packet radio revival**: BBS, nodes, and modern soundmodem/VARA FM. 🧪
+9. **Linking**: AllStarLink, EchoLink and IRLP, and what linking the W0WYV repeater could look like. 🧪
+10. **Raspberry Pi in the shack**: ten projects for under $100. 🔧🎓
+11. **Python and AI for hams**: CAT control, logging automation and code generation, a sequel to the January Claude talk. 🧪
+12. **Logging and confirmations**: LoTW, QRZ, eQSL and Club Log made painless. 🟢
+13. **Remote operating**: running your HF station from a phone or laptop (RemoteRig, SmartSDR, Wavelog/Cloudlog). 🧪
+14. **SSTV and image modes**: receive ISS SSTV events with a handheld. 🎓🟢
+15. **Decoding the sky**: ADS-B (aircraft), ACARS and AIS with a $35 SDR. A natural fit for Bellevue's aviation and Offutt community. 🎓🔧
+
+## SDR, satellites and space
+
+16. **SDR 101**: RTL-SDR, SDRplay, Airspy, and web SDRs (KiwiSDR/WebSDR); see the whole band at once. 🟢🔧🎓
+17. **Working FM satellites with a handheld**: Arrow-style Yagi, Doppler, and a live pass in the parking lot (July evenings work well). 🔧🎓
+18. **Linear transponder satellites and QO-100 (geostationary) basics.** 🧪
+19. **ARISS: how a school talks to the ISS**, and what Bellevue would need to host a contact. — [ARISS](https://www.ariss.org/) 🎤🎓
+20. **Weather satellite imagery**: Meteor-M LRPT and GOES HRIT now that the NOAA APT satellites are retired. 🔧🧪
+21. **Hydrogen-line radio astronomy with an SDR and a homebuilt horn.** 🧪🎓
+22. **Space weather and the post-peak solar cycle**: what Cycle 25's decline means for HF in 2027–2030. 🟢
+23. **HamSCI citizen science**: Grape receivers, PSWS, and how hams contribute to ionospheric research. — [HamSCI](https://hamsci.org/) 🧪🎓
+
+## Antennas and station building
+
+24. **Build an end-fed half-wave (EFHW) and 49:1 unun** in one evening. 🔧🟢
+25. **Antenna modeling** with 4nec2/MMANA-GAL/EZNEC: see why your dipole does what it does. 🧪
+26. **Verticals and radials**: how many radials you really need. 🧪
+27. **Stealth antennas** for HOAs, apartments and rentals. 🟢
+28. **Coax and connectors workshop**: PL-259 soldering, crimp N-connectors, and feedline loss demos. 🔧🟢
+29. **Grounding, bonding and lightning protection**: Nebraska storm season and NEC basics. 🚨🧪
+30. **NanoVNA hands-on**: SWR, impedance, cable length and filter tuning. 🔧
+31. **Station power**: LiFePO4, solar, generators, and keeping the shack running in an outage. 🚨🔧
+32. **RFI detective**: finding noise from solar inverters, LED bulbs and chargers; the ARRL RFI process. 🧪🟢
+33. **Tower and climbing safety**, with a guest from a tower crew or broadcast engineering. 🎤
+34. **Mobile installs**: bonding, power, and antennas on modern vehicles (and EVs). 🔧
+35. **Magnetic loops**: theory, build, and why they're great for small lots. 🔧🧪
+36. **Homebrew antenna shootout**: members bring antennas and compare them on an analyzer and on the air. 🔧🟢
+
+## On-the-air activities
+
+37. **POTA activation how-to**, which supports BARC's monthly public POTA objective. — [Parks on the Air](https://parksontheair.com/) 🟢🎓
+38. **Contesting for beginners**: Sweepstakes, NAQP and state QSO parties; logging software and etiquette. 🟢
+39. **Running a club contest station**: multi-op teamwork and N1MM networking. 🧪
+40. **DXing in 2027**: clusters, pileup technique, and chasing DXCC as the cycle declines. 🟢
+41. **Learning CW in 2027**: CW Academy, Long Island CW Club, and apps; a straight key and paddle petting zoo. — [CWops](https://cwops.org/) 🟢🔧
+42. **QRP: doing more with 5 watts.** 🟢
+43. **Fox hunting and ARDF**: build a tape-measure Yagi, then hunt a hidden transmitter after the meeting. 🔧🎓🟢
+44. **Running a special-event station**: 1x1 calls, QSL cards and publicity. 🟢
+45. **Field Day planning (May)** and **Field Day lessons learned (July)**. — [ARRL Field Day](https://www.arrl.org/field-day) 🟢
+46. **Winter Field Day recap and prep.** 🟢
+47. **VHF/UHF weak-signal and rover operating**: June and September VHF contests. 🧪
+48. **Meteor scatter and EME** (moonbounce) basics with digital modes. 🧪
+49. **Summits on the Air**: road-trip summits within a day of Omaha. 🟢
+
+## Emergency communications and public service
+
+50. **SKYWARN spotter training** with the NWS Omaha/Valley office (spring is spotter season). — [NWS Omaha/Valley](https://www.weather.gov/oax/) 🎤🚨🟢
+51. **Sarpy County Emergency Management**: how the EOC uses amateur radio; aligns with BARC's EOC teamwork goal. 🎤🚨
+52. **Simulated Emergency Test planning (September)**, with a repeater-failure-to-simplex drill. 🚨🔧
+53. **Go-kit show-and-tell**: members bring their kits and the club votes on the best. 🚨🟢🔧
+54. **ICS basics for hams**: ICS-100 concepts and ICS-213/214 forms. 🚨
+55. **Net control 101**: running the Monday Protocol Net, which supports BARC's goal of more net controls. 🚨🟢
+56. **Public-service event comms**: parades, walks and races; how to run tactical nets. 🚨🟢
+57. **Grid-down communications**: what works when cell and internet fail (simplex, NVIS, HF, Winlink). 🚨
+58. **Radiogram writing contest**: speed and accuracy, as a follow-on to the April NTS night. 🔧🚨
+59. **Health-and-welfare traffic in real disasters**: case studies from recent hurricanes and floods. 🚨
+
+## Science, history and community
+
+60. **Radio at Offutt and SAC**: Strategic Air Command communications history (pending approval, with a retired-communicator guest). 🎤
+61. **History of amateur radio in Bellevue and Omaha**, with old *Spark Gap* and *Ham Hum* newsletters. 🟢
+62. **Military Auxiliary Radio System (MARS)**: then and now. 🎤
+63. **Tour or video tour of the W0WYV repeater** with the trustee: how a repeater, duplexer and controller work. 🟢🔧
+64. **How the ionosphere works**: NVIS, skip, gray-line and propagation tools (VOACAP, PSKReporter). 🟢
+65. **Broadcast engineering**: a guest from a local TV or radio station on towers, transmitters and FCC compliance. 🎤
+66. **Amateur radio and aviation**: aviation band listening, ATC phraseology, and links to the BPS aviation academy. 🎓🎤
+
+## Guest speakers (in person or on Zoom)
+
+67. **ARRL Nebraska Section Manager / Section Emergency Coordinator**: the Section's year ahead. 🎤
+68. **A young ham or YOTA camp alumnus** on what made them stick with the hobby (on Zoom). 🎤🎓
+69. **An ARISS mentor** on preparing a school for an ISS contact (on Zoom). 🎤🎓
+70. **An NWS meteorologist** on severe-weather radar and what spotter reports are worth. 🎤🚨
+71. **A Scout leader and Scouts from KN0BSA**: Scouts run part of the meeting. 🎓🟢
+72. **An FCC/regulatory update**: recent rule changes and how to comment on proposals. 🎤
+73. **AARC speaker exchange**: an AARC member presents its best program, and BARC returns the favor. 🎤
+
+## Hands-on, build and social nights
+
+74. **Soldering 101** with practice boards; kids welcome. 🔧🎓🟢
+75. **Build night**: 2 m J-pole or tape-measure Yagi. 🔧🎓🟢
+76. **Build night**: mesh node in a weatherproof case. 🔧🎓
+77. **Build night**: Morse code practice oscillator kit. 🔧🎓🟢
+78. **QRP transceiver kit build-along**, over several sessions. 🔧🧪
+79. **HT programming clinic**: CHIRP, plus the Claude method from January. 🔧🟢
+80. **"Radio ER" repair clinic**: bring broken gear for diagnosis. 🔧
+81. **Swap meet and show-and-tell**: bring your favorite rig, gadget or oddity (good for November). 🟢
+82. **Ham radio trivia or Jeopardy night** with small prizes. 🟢🎓
+83. **"What I wish I'd known" panel** of recently licensed members. 🟢
+84. **Elmer speed-dating**: newcomers rotate through tables by interest (HF, digital, emcomm, mesh, CW). 🟢
+85. **Shack tour video night**: members send photos and short videos. 🟢
+86. **Homebrew contest**: judged categories and bragging rights. 🔧
+87. **Oscilloscope and test-equipment basics.** 🔧🧪
+
+## Practical and regulatory
+
+88. **Upgrade night**: launch a General/Extra study group with a VE session date as the goal. 🟢
+89. **RF exposure evaluations**: doing the FCC-required routine evaluation for your station. 🧪
+90. **Buying used gear safely**: avoiding scams, testing before you pay, and fair prices. 🟢
+91. **Cybersecurity and privacy for hams**: callsign lookups, scams, and securing hotspots and remote stations. 🧪
+92. **Planning your station's future**: documenting gear and helping your family handle it someday (silent-key planning). 🟢
+93. **How BARC works**: budget, repeater costs, and how to volunteer. Useful just before elections. 🟢
+
+## A possible 2027 calendar
+
+This mixes technical depth with newcomer appeal and lines up with the ham-radio calendar.
+
+| Date | Suggested program | Why then |
+|---|---|---|
+| Feb 18 | **Digital-voice panel: DMR, D-STAR, Fusion, P25, M17** | Indoor winter month. Builds on January's radio-programming talk. |
+| May 20 | **Field Day planning + build an EFHW** (topics 24, 45) | Field Day is June 26–27, 2027 |
+| Jun 17 | **POTA activation how-to** (37), with Kids Day the weekend after (June 19) | Summer park season; youth hook |
+| Jul 15 | **Working FM satellites with a handheld**, with a live pass in the parking lot (17) | Long evenings; Field Day recap first |
+| Aug 19 | **Hotspots and codeplugs night** (1) *or* **Winlink** (4) | Hands-on follow-up to the panel; or emcomm prep before the SET |
+| Sep 16 | **Fox hunting: build a Yagi, then hunt** (43) | Before JOTA (Oct 15–17, 2027); great for Scouts |
+| Oct 21 | **Sarpy County Emergency Management or NWS guest** (51/70) | After the October SET; plan next spring's spotter training |
+| Nov 18 | **Swap meet, show-and-tell, and Winter Field Day prep** (81, 46) | Social year-end meeting before the December break |
+
+::: {.callout-tip title="Making programs pull in new members"}
+- **Poll members** on Groups.io: list 15 topics and let members vote for their top 3.
+- **Add a 10-minute "Newcomer corner"** before each technical talk, a plain-language intro to the night's topic.
+- **Record or stream** the talk, then post a 60-second clip to Facebook and YouTube.
+- **Advertise outward-facing nights** (SDR, satellites, fox hunts, build nights) on the Omaha STEM Ecosystem calendar and to Scout troops. Those are the programs most likely to bring first-time visitors.
+- **Ask presenters for one "next step"** attendees can take that week (a link, a kit, a net to check into).
+:::

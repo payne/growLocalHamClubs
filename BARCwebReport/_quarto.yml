@@ -1,0 +1,100 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "ideas/*.qmd"
+
+website:
+  title: "BARC Growth Report"
+  description: "How the Bellevue Amateur Radio Club can attract more active and younger members."
+  site-url: https://payne.github.io/growLocalHamClubs/BARCwebReport/
+  repo-url: https://github.com/payne/growLocalHamClubs
+  repo-subdir: BARCwebReport
+  repo-actions: [source, issue]
+  page-navigation: true
+  back-to-top-navigation: true
+  reader-mode: true
+  bread-crumbs: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: primary
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Ideas
+        href: ideas/index.qmd
+      - text: Costs
+        href: costs.qmd
+      - text: Cooperation
+        href: cooperation.qmd
+      - text: 2027 Programs
+        href: programs.qmd
+      - text: Downloads
+        href: downloads.qmd
+    right:
+      - text: "AARC report"
+        href: "../AARCwebReport/"
+      - icon: house
+        href: "../"
+        aria-label: All reports
+      - icon: github
+        href: https://github.com/payne/growLocalHamClubs
+        aria-label: GitHub
+  sidebar:
+    style: docked
+    collapse-level: 1
+    contents:
+      - section: Overview
+        contents:
+          - index.qmd
+          - club.qmd
+      - section: Ideas
+        href: ideas/index.qmd
+        contents:
+          - ideas/01-modernize-website.qmd
+          - ideas/02-offutt-outreach.qmd
+          - ideas/03-schools-bellevue-university.qmd
+          - ideas/04-scouts-to-licensees.qmd
+          - ideas/05-elmer-bootcamp.qmd
+          - ideas/06-public-pota.qmd
+          - ideas/07-public-demos.qmd
+          - ideas/08-modern-communications.qmd
+          - ideas/09-meeting-format.qmd
+          - ideas/10-mesh-networking.qmd
+          - ideas/11-equipment-library.qmd
+          - ideas/12-grants.qmd
+          - ideas/13-metrics.qmd
+          - ideas/14-youth-leadership-yota.qmd
+      - section: Analysis
+        contents:
+          - costs.qmd
+          - cooperation.qmd
+          - programs.qmd
+      - section: Reference
+        contents:
+          - downloads.qmd
+          - sources.qmd
+          - method.qmd
+  page-footer:
+    left: "BARC Growth Report · 2026-12-24 · not an official club publication"
+    right:
+      - text: "AARC report"
+        href: "../AARCwebReport/"
+      - text: "Built with Quarto"
+        href: https://quarto.org
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    anchor-sections: true
+    format-links: false

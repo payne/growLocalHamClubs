@@ -1,0 +1,13 @@
+---
+title: "Idea 8: Scheduled, Family-Friendly POTA Outings"
+description: "Social, outdoor operating that appeals to younger people and families. Estimated cost: $0–$800."
+cost: "$0–$800"
+order: 8
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](08-pota-outings.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../AARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea08.qmd >}}

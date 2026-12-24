@@ -1,0 +1,13 @@
+---
+title: "Idea 15: Re-activate Inactive Local Licensees"
+description: "Many licensed hams in the Omaha metro aren't in any club. Invite them. Estimated cost: $50–$400 / year."
+cost: "$50–$400 / year"
+order: 15
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](15-reactivate-lapsed-hams.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../AARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea15.qmd >}}

@@ -1,0 +1,55 @@
+Omaha and Bellevue are part of one metro area. The **Ak-Sar-Ben Amateur Radio Club (AARC, K0USA)** and the **Bellevue Amateur Radio Club (BARC, W0WYV)** draw from overlapping pools of hams, Scouts, students and schools. Yet few people belong to both clubs. That is fine: the clubs have different strengths. But it means each club works hard on things the other already does well, and the clubs risk competing for the same volunteers, teachers and Scout troops.
+
+## How the clubs differ
+
+| | **AARC** (Ak-Sar-Ben ARC) | **BARC** (Bellevue ARC) |
+|---|---|---|
+| Call sign | K0USA | W0WYV |
+| Home turf | Omaha / Douglas County | Bellevue / Sarpy County |
+| History | Founded 1944–45; ARRL-affiliated since 1945; roots in the 1920s | ARRL-affiliated club; founding date not stated on its site |
+| Monthly meeting | **2nd Friday, 7 PM**, American Red Cross, 2912 S 80th Ave, Omaha | **3rd Thursday, 7:30 PM** (no December meeting), Masonic Lodge, 1910 Franklin St, Bellevue |
+| Main repeater | 146.940 MHz (−600 kHz), PL 131.8, KETV tower; SKYWARN reporting frequency since 2005 | 147.390 MHz (+), PL 131.8; backup WB0QQK 145.115 (−) PL 179.9 |
+| Weekly nets | Douglas Co. ARES net, Sunday 9 PM | Protocol Net Monday 8 PM; tech net Tuesday; KN0BSA Scouting net Wednesday |
+| Dues | $20/yr; students $8; family members $4; **first year free** for new hams | $12/yr; family $18; students $6; **first year free** for new licensees |
+| Signature strengths | Big public-service events (Omaha Marathon, Market-to-Market, Corporate Cup, State Track); SKYWARN; Flea-Esta hamfest; USS Hazard / Museum Ships Weekend; *Ham Hum* newsletter archive back to 1951; equipment loan library | **Radio Scouting (KN0BSA)**: merit badge, fox hunts, Kids Day, JOTA; NTS traffic team; written vision with a **+5%/yr** growth goal; Sarpy County EOC / ARES; Winter Field Day |
+| Youth program | None formal | Strong, through Scouting |
+| Web presence | Modern, mobile-friendly website, Facebook, Groups.io | New mobile-first [bellevuearc.net](https://bellevuearc.net/) with a live calendar and iCal feed; Groups.io; legacy bellevuearc.org still live |
+
+Sources: [aksarbenarc.org](https://www.aksarbenarc.org/), [aksarbenarc.org/about](https://www.aksarbenarc.org/about), [bellevuearc.net](https://bellevuearc.net/), [bellevuearc.org](http://bellevuearc.org/), [BARC membership form (PDF)](http://bellevuearc.org/docs/barc_membership.pdf), [BARC Protocol Net page](http://barc.dbw.org/protocolnet/), [RepeaterBook: W0WYV](https://www.repeaterbook.com/repeaters/details.php?ID=8613&state_id=31), [ARRL club listing: Bellevue ARC](https://www.arrl.org/Groups/view/bellevue-arc).
+
+**The short version:** AARC is strong at public service, events and a modern online presence. BARC is strong at youth/Scouting, formal traffic handling and strategic planning. Each club's gap is the other's strength.
+
+## Avoiding interference
+
+The clubs already avoid the most obvious conflict: meetings fall on different weeks and different nights (AARC on the 2nd Friday, BARC on the 3rd Thursday), and the weekly nets run on different evenings. A few habits would keep it that way as both clubs grow.
+
+1. **One shared metro calendar.** AARC's site already lists other clubs' meetings (BARC, SWIARC, Lincoln, Pioneer). BARC's new site publishes a Groups.io iCal feed that other clubs could subscribe to. Make a single shared Google Calendar that every metro club embeds and edits, covering meetings, nets, VE sessions, classes, hamfests, Field Day and public-service events. Check it before setting any date.
+2. **Stagger VE sessions and license classes.** If AARC tests in odd months and BARC in even months, the metro offers a test session nearly every month, instead of two in the same weekend and none for the next two months.
+3. **Don't stack big events.** Keep Flea-Esta, demo days, POTA outings and special events off each other's weekends. For Field Day, either pick well-separated sites with distinct operating classes or run a joint operation.
+4. **A default "lead club" for outreach.** Both clubs sit inside the same Scout council and talk to overlapping schools. To avoid two clubs cold-calling the same teacher:
+   - BARC leads Scouting (KN0BSA) and Sarpy County schools.
+   - AARC leads Douglas County schools and Omaha public-service events.
+   - The other club supports with volunteers and gear.
+5. **Coordinate frequencies.** Both repeaters use PL 131.8 on different frequencies, which works today. Route any new repeater, link, or mesh infrastructure node through the state frequency coordinator, and tell the other club first.
+6. **No poaching, and openly welcome dual membership.** Publicly encourage members to join both clubs. With dues of $20 and $12, joining both costs less than one tank of gas. Consider a "metro reciprocal" discount: first-year dues waived at the second club.
+
+## Cooperating to grow the hobby
+
+| Joint project | Who brings what | Est. cost (split) |
+|---|---|---|
+| **Metro New-Ham Bootcamp** twice a year, hosts alternating | AARC: loaner gear, repeater tour. BARC: net-control and NTS training | $150–$300/yr |
+| **Shared Elmer roster** (one sign-up list, matched by interest and location) | Both | $0 |
+| **Metro youth pipeline**: Scouting → license → club | BARC: KN0BSA merit badge, JOTA, Kids Day. AARC: youth license classes, loaner HTs | $100–$400/yr |
+| **Interoperable mesh network** (MeshCore/Meshtastic) across Omaha, Bellevue and Council Bluffs | AARC: Jan 2027 MeshCore momentum. BARC: Sarpy coverage | $300–$900 one-time, combined |
+| **Joint ARES drills** across Douglas and Sarpy Counties (simulated repeater failure, NTS traffic) | AARC: SKYWARN/K0USA. BARC: Protocol Net simplex drill, NTS | $0 |
+| **Joint grant proposal**: "Omaha Metro Youth Radio Initiative" (ARRL Club Grant / ARDC) | One proposal, two clubs, bigger reach, stronger case | $0 cash; ~30 hrs |
+| **One metro Discord + a "Ham Radio Omaha" landing page** listing every club, net, class and test date | Both (plus SWIARC, Pioneer, Plattsmouth, Lincoln) | $0–$25/yr |
+| **Joint Field Day / Winter Field Day GOTA station** and a joint Kids Day | Both | $0–$200 |
+| **Speaker exchange**: each club's best programs presented at the other's meeting. For example, AARC's Jan 8 MeshCore talk and BARC's Jan 21 radio-programming talk are both by James W8ING; the digital-voice panel could draw from both clubs | Both | $0 |
+| **Shared booth** at the Nebraska Science Festival, Maker Faire and Sarpy County Fair | Both | Shares the demo kit cost |
+
+**Precedent:** neighboring clubs do this elsewhere. For example, the Pen Bay ARC (W1PBR) and Lincoln County ARC (K1LX) in Maine joined forces for ARRL Field Day 2025 ([PenBay Pilot](https://www.penbaypilot.com/node/259506)). ARRL's Field Day Station Locator helps people find any nearby operation to visit ([ARRL Field Day](https://www.arrl.org/field-day)). ARRL also encourages clubs to use Field Day as a recruiting tool ([ARRL Club News, Oct 2025](https://www.arrl.org/clubletterissue?issue=2025-10-21)).
+
+::: {.callout-note title="A simple first step"}
+Have the two club presidents (or their delegates) meet once a quarter for coffee to compare calendars. The first agenda item: set up the shared calendar and agree on staggered VE months.
+:::

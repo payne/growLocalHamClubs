@@ -1,0 +1,26 @@
+---
+title: "Method & Caveats"
+format: html
+---
+
+## How this was produced
+
+This analysis was researched and written with **Claude Code** (Anthropic), at the request of a local ham:
+
+1. **Club websites.** The clubs' public websites were read on 2026-12-24: [aksarbenarc.org](https://www.aksarbenarc.org/about), [bellevuearc.org](http://bellevuearc.org/) and the BARC membership form.
+2. **Web searches.** About 20 searches covered club growth, youth outreach, mentoring, ARRL/ARDC programs, mesh networking, POTA, Scouting and local STEM partners.
+3. **Writing.** Each idea is tied to what the club already does, is cited, and carries a rough cost estimate.
+
+## Caveats
+
+- **Average age** is our reading of "lower the average of their members."
+- **Costs** are planning estimates, not quotes.
+- **Evidence** on what grows clubs is mostly anecdotal. No controlled studies were found.
+- **Older details:** program terms and dates (youth licensing grant, grant cycles, YOTA camp) come from 2021–2025 sources. Re-check them before acting.
+- **Club facts** are as published on each club's website on the date above. Neither club's actual membership size or age profile was available.
+
+## Source files
+
+- [GitHub repository](https://github.com/payne/growLocalHamClubs)
+- [Session log (claude-log.md)](https://github.com/payne/growLocalHamClubs/blob/main/claude-log.md)
+- [Markdown notes for BARC](https://github.com/payne/growLocalHamClubs/tree/main/notes/barc)

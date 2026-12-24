@@ -1,0 +1,13 @@
+---
+title: "Idea 10: MeshCore/Meshtastic as a Gateway (Shared With the Metro)"
+description: "Use the current interest in LoRa mesh to attract makers and younger people, then guide them toward a license. Estimated cost: $300–$900 one-time."
+cost: "$300–$900 one-time"
+order: 10
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](10-mesh-networking.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../BARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea10.qmd >}}

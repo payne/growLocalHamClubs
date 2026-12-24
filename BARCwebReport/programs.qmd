@@ -1,0 +1,7 @@
+---
+title: "2027 Meeting Program Ideas"
+description: "About 90 candidate topics for BARC's 2027 monthly meeting programs, plus a draft calendar."
+format: html
+---
+
+{{< include _partials/_programs.qmd >}}

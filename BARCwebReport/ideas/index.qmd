@@ -1,0 +1,13 @@
+---
+title: "All ideas for BARC"
+description: "14 cited ideas, each with a cost estimate. Click a card to read it; every idea is also available as a PDF."
+format: html
+listing:
+  contents: "[0-9]*.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "order"
+  fields: [title, description]
+  sort-ui: false
+  filter-ui: true
+---

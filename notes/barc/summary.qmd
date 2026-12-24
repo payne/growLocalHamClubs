@@ -1,0 +1,39 @@
+## The questions
+
+1. How can the **Bellevue Amateur Radio Club (BARC)** attract more hams who are **active in the club**?
+2. How can BARC **lower the average age** of its members?
+
+::: {.callout-note title="National context"}
+The average ARRL member was about **68** in 2019 ([Wikipedia](https://en.wikipedia.org/wiki/Amateur_radio_operator)). About **70%** of hams were projected to be over 55 by the 2020s ([4X4XM](https://www.qsl.net/4x4xm/Demographics/How-Many-Radio-Amateurs.htm)). BARC's membership form already collects birthdays and first-licensed dates, so BARC can measure its own baseline today.
+:::
+
+## The core insight
+
+**BARC already has the right plan. The gap is execution and visibility.** BARC's home page lays out a vision ("growing +5% per year") and objectives that match the research closely: monthly public POTA, youth outreach through JOTA, Kids Day and YOTA, fair demos, school partnerships, and more net control operators. BARC also runs one of the strongest youth assets of any club in the region, the **KN0BSA Radio Scouting** program.
+
+The new [bellevuearc.net](https://bellevuearc.net/) site fixes the club's front door: it's mobile-first and has a live calendar and a 2027 program schedule. Two gaps remain:
+
+- The legacy bellevuearc.org, with 2016 content, is still live and isn't redirected.
+- The step from merit badge to license to active member isn't visible anywhere.
+
+Two research findings point to the fix:
+
+- Only about **2 in 10** new Technicians ever get on the air without mentoring ([ARRL NE Division](https://nediv.arrl.org/mentoring-and-new-ham-development/)).
+- **Offutt AFB**, next door, is full of young, technical people.
+
+## What BARC already does well
+
+- **Radio Scouting (KN0BSA):** the merit badge, fox hunts, Kids Day and JOTA
+- **A written strategy** with a measurable growth goal
+- **Formal traffic handling** (NTS) and net-control training
+- **The cheapest dues in the metro:** $12, students $6, and a free first year
+
+## A 90-day starter plan
+
+1. **Finish the website move** (Idea 1): redirect bellevuearc.org to bellevuearc.net and update the ARRL listing and membership form. *$0–$50/yr*
+2. **Measure the +5% goal** (Idea 13): compute median age and new-ham share from the membership forms. *$0*
+3. **Scouts to licensees** (Idea 4): a "Next Step" card at every merit badge session, plus $0 student dues. *~$100–$300*
+4. **Mentor every new ham** (Idea 5): Elmers and a bootcamp after each Tech class; use the Monday Protocol Net as training wheels. *$0–$300*
+5. **Contact Offutt** (Idea 2) about a "get licensed before your next PCS" class. *$0–$200*
+6. **Fill the 2027 program calendar** (see *2027 Program Ideas*) with topics that also attract newcomers.
+7. **Talk to AARC** (see *Cooperation*): a shared calendar, staggered VE sessions, and a joint new-ham bootcamp.

@@ -1,0 +1,27 @@
+**Bellevue Amateur Radio Club (BARC, W0WYV)**, Bellevue, Nebraska. Website: [bellevuearc.net](https://bellevuearc.net/) (new); legacy site [bellevuearc.org](http://bellevuearc.org/). Mission: "To advance the art, science, enjoyment, and utilization of Amateur Radio starting with Bellevue and expanding to other regions within the state." ([bellevuearc.org](http://bellevuearc.org/))
+
+| | |
+|---|---|
+| Meetings | 3rd Thursday (except December), 7:30 PM (doors open 7:00), Masonic Lodge dining hall, 1910 Franklin St, Bellevue. Board meets quarterly. |
+| Repeater | W0WYV 147.390 MHz (+), PL 131.8; backup WB0QQK 145.115 (−) PL 179.9 |
+| Nets | **Protocol Net**, Mondays 8 PM; tech net Tuesday and KN0BSA Scouting net Wednesday (per [RepeaterBook](https://www.repeaterbook.com/repeaters/details.php?ID=8613&state_id=31)) |
+| Youth | **KN0BSA Mid-America Radio Scouting Group**: Radio merit badge, fox hunts, Kids Day on the Air, JOTA; also serves non-Scouting youth groups |
+| Traffic | Tom Huber Memorial NTS Traffic Team; monthly NTS training |
+| Licensing | Technician license classes; VE test sessions |
+| Dues | $12/yr; family $18; full-time students $6; complimentary for the rest of the first year licensed ([form](http://bellevuearc.org/docs/barc_membership.pdf)) |
+| Newsletter | *Spark Gap* |
+| Online | New mobile-first site [bellevuearc.net](https://bellevuearc.net/) with a live calendar, iCal feed and 2027 program schedule; Groups.io (`groups.io/g/BellevueARC`); legacy bellevuearc.org still online |
+| 2027 programs (booked so far) | Jan 21: using Claude to inventory and program mesh and ham radios (James W8ING) · Mar 18: "What's going on with the League" (Todd KK0DX, ARRL Midwest Division Vice Director-elect) · April: NTS hands-on activity (Dudley KD0NMD) · planned: digital-voice panel (DMR, D-STAR, Fusion, P25, M17) — [calendar](https://bellevuearc.net/calendar/) |
+
+**BARC's own written plan** (from its home page):
+
+- **Vision:** "An amateur radio club growing +5% per year while promoting public awareness of the hobby and service while collaborating with other Ham clubs and local academic institutions to enhance STEAM curriculum."
+- **Goals:** Farmers Market and County/State Fair demos; more net control operators; teamwork with the Sarpy County EOC; a monthly Protocol Net with a simulated repeater failure.
+- **Objectives:** a monthly public POTA outing; monthly youth outreach (JOTA, Kids Day, YOTA); parades; radio Scouting; Field Day and Winter Field Day; a "dynamic" website; Facebook and the Omaha STEM Ecosystem.
+
+**Gaps found:**
+
+- **Website:** the new [bellevuearc.net](https://bellevuearc.net/) closes most of the website gap. The legacy bellevuearc.org, though, is still live with stale 2016/2021/2024 items and older officer listings, and isn't redirected.
+- **Execution:** several written objectives (monthly public POTA, fair demos, school and STEM collaboration) aren't yet visible as scheduled events.
+- **Programs:** no equipment loan program or mentor program is visible.
+- **Data:** no published membership size or age data.

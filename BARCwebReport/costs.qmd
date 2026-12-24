@@ -1,0 +1,7 @@
+---
+title: "Cost Summary"
+description: "Estimated first-year cost of every idea."
+format: html
+---
+
+{{< include _partials/_costs.qmd >}}

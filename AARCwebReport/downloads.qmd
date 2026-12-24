@@ -1,0 +1,36 @@
+---
+title: "Downloads"
+description: "The whole report, or any single idea, as a PDF."
+format: html
+---
+
+## Full report
+
+[<i class='bi bi-file-earmark-pdf'></i> AARC full report (PDF)](AARC-report.pdf){.btn .btn-primary .btn-lg}
+
+It includes the executive summary, club profile, every idea, the cost summary, AARC/BARC cooperation, and sources, with a table of contents.
+
+## Individual ideas
+
+| # | Idea | Download |
+|---:|---|---|
+| 1 | Structured Elmer (Mentor) Program + "Ham Bootcamp" | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/01-elmer-mentoring-bootcamp.pdf) · [Web](ideas/01-elmer-mentoring-bootcamp.qmd) |
+| 2 | Get-On-The-Air (GOTA) Operating Nights | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/02-get-on-the-air-nights.pdf) · [Web](ideas/02-get-on-the-air-nights.qmd) |
+| 3 | MeshCore / Meshtastic as a Gateway for Younger Makers | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/03-mesh-networking-gateway.pdf) · [Web](ideas/03-mesh-networking-gateway.qmd) |
+| 4 | Make Youth & Students Free; Push Youth Licensing | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/04-youth-licensing-and-dues.pdf) · [Web](ideas/04-youth-licensing-and-dues.qmd) |
+| 5 | School, STEM & Makerspace Partnerships (incl. ARISS) | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/05-school-stem-partnerships.pdf) · [Web](ideas/05-school-stem-partnerships.qmd) |
+| 6 | Scouting: JOTA, Radio Merit Badge, Kids Day | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/06-scouting-jota-kids-day.pdf) · [Web](ideas/06-scouting-jota-kids-day.qmd) |
+| 7 | Apply for ARRL Club Grants and ARDC Grants | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/07-grants.pdf) · [Web](ideas/07-grants.qmd) |
+| 8 | Scheduled, Family-Friendly POTA Outings | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/08-pota-outings.pdf) · [Web](ideas/08-pota-outings.qmd) |
+| 9 | Discord, Hybrid Meetings, Short-Form Video | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/09-modern-communications.pdf) · [Web](ideas/09-modern-communications.qmd) |
+| 10 | Meeting Format & Timing for Working People and Families | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/10-meeting-format.pdf) · [Web](ideas/10-meeting-format.qmd) |
+| 11 | Expand the Equipment Loan Library | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/11-equipment-library.pdf) · [Web](ideas/11-equipment-library.qmd) |
+| 12 | Build Nights / Kit Building | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/12-build-nights.pdf) · [Web](ideas/12-build-nights.qmd) |
+| 13 | College Club Partnership (UNO, Creighton, MCC, UNL) | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/13-collegiate-partnership.pdf) · [Web](ideas/13-collegiate-partnership.qmd) |
+| 14 | Measure It: Age, Activity, and Retention Metrics | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/14-metrics.pdf) · [Web](ideas/14-metrics.qmd) |
+| 15 | Re-activate Inactive Local Licensees | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/15-reactivate-lapsed-hams.pdf) · [Web](ideas/15-reactivate-lapsed-hams.qmd) |
+| 16 | Youth Leadership + YOTA Camp Sponsorship | [<i class='bi bi-file-earmark-pdf'></i> PDF](ideas/16-youth-leadership-yota.pdf) · [Web](ideas/16-youth-leadership-yota.qmd) |
+
+## Source files
+
+The markdown notes, Quarto sources and the session log are on [GitHub](https://github.com/payne/growLocalHamClubs).

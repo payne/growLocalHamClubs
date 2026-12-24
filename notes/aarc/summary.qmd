@@ -1,0 +1,29 @@
+## The questions
+
+1. How can the **Ak-Sar-Ben Amateur Radio Club (AARC)** attract more hams who are **active in the club**?
+2. How can AARC **lower the average age** of its members?
+
+::: {.callout-note title="National context"}
+The average ARRL member was about **68** in 2019 ([Wikipedia](https://en.wikipedia.org/wiki/Amateur_radio_operator)). About **70%** of hams were projected to be over 55 by the 2020s ([4X4XM](https://www.qsl.net/4x4xm/Demographics/How-Many-Radio-Amateurs.htm)). ARRL warns that contesting faces a "demographic cliff" ([ARRL News](https://www.arrl.org/news/traditional-amateur-radio-contesting-faces-a-demographic-cliff)). AARC does not publish its own member count or ages, so its baseline is unknown.
+:::
+
+## The core insight
+
+**The bottleneck is activation, not licensing.** One New England club found that for every 10 new Technicians, only about **2** ever get on the air ([ARRL NE Division](https://nediv.arrl.org/mentoring-and-new-ham-development/)). ARRL blames a lack of mentoring ([QST, Jan 2020](https://www.arrl.org/files/file/QST/This%20Month%20in%20QST/January%202020/Kemmerer.pdf)). AARC already gets people licensed: it runs classes and VE sessions, and new hams get their first year free. The fastest win is turning those licensees into active, returning members, and putting the club in front of younger people where they already gather: maker spaces, schools, Discord, and mesh networking.
+
+## What AARC already does well
+
+- **Public-service leadership** across Omaha, plus the K0USA SKYWARN repeater
+- **A low barrier to joining:** $20 dues, a free first year for new hams, and a loaner library
+- **Outreach** at Maker Faire and the Nebraska Science Festival
+- **A modern, mobile-friendly website**
+- **A MeshCore program on Jan 8, 2027:** a ready-made hook for younger tech hobbyists
+
+## A 90-day starter plan
+
+1. **Measure** (Idea 14): a 5-question survey of age band, activity, and what would bring members to more events. *$0*
+2. **Ride the MeshCore wave** (Idea 3): a public mesh build night after Jan 8, plus 4–6 loaner nodes. *~$300–$600*
+3. **Mentor every new ham** (Idea 1): recruit 5–8 Elmers and pair each new licensee at the next VE session. *$0–$300*
+4. **Open a Discord** (Idea 9) and post short clips of every event. *$0*
+5. **Apply for a grant** (Idea 7) to fund the school, loaner library, and YOTA ideas. *$0 cash*
+6. **Talk to BARC** (see *Cooperation*): a shared calendar, staggered VE sessions, and a joint new-ham bootcamp.

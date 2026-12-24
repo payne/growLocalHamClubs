@@ -1,0 +1,20 @@
+| # | Idea | Estimated cost |
+|---:|----------------------------------------------------------------------|-------------------------------------|
+| 1 | [Finish the Website Move: One Current, Mobile-Friendly Front Door](ideas/01-modernize-website.qmd) | $0–$50 / year |
+| 2 | [Recruit at Offutt AFB: Young, Technical, and Next Door](ideas/02-offutt-outreach.qmd) | $0–$200 / year |
+| 3 | [Bellevue Public Schools, Bellevue University, and the Omaha STEM Ecosystem](ideas/03-schools-bellevue-university.qmd) | $0–$2,000 (grant-fundable) |
+| 4 | [Turn the Radio Scouting Program into a Licensing Pipeline](ideas/04-scouts-to-licensees.qmd) | $0–$300 / year |
+| 5 | [Elmer Program + New-Ham Bootcamp After Every Tech Class](ideas/05-elmer-bootcamp.qmd) | $0–$300 / year |
+| 6 | [Deliver the Monthly Public POTA Outing (and Make It Family-Friendly)](ideas/06-public-pota.qmd) | $0–$800 |
+| 7 | [Farmers Markets, Sarpy County Fair, Parades: Demos That Capture Contacts](ideas/07-public-demos.qmd) | $150–$600 one-time, ~$50/yr after |
+| 8 | [Discord, Facebook, Short Video, and Hybrid Meetings](ideas/08-modern-communications.qmd) | $0–$450 / year |
+| 9 | [Meeting Format, Timing, and Welcome](ideas/09-meeting-format.qmd) | $0 |
+| 10 | [MeshCore/Meshtastic as a Gateway (Shared With the Metro)](ideas/10-mesh-networking.qmd) | $300–$900 one-time |
+| 11 | [Start an Equipment Loan Library](ideas/11-equipment-library.qmd) | $500–$1,500 one-time (grant-fundable) |
+| 12 | [Apply for ARRL Club Grants and ARDC Grants](ideas/12-grants.qmd) | $0 cash |
+| 13 | [Measure the +5% Goal (and Member Age)](ideas/13-metrics.qmd) | $0 |
+| 14 | [Youth Leadership, Net Control, and YOTA Sponsorship](ideas/14-youth-leadership-yota.qmd) | $0–$1,200 / year |
+
+::: {.callout-warning title="About these numbers"}
+These are **planning estimates**, based on typical 2025–2026 retail prices and on program fees cited in each idea. They are not vendor quotes. Several of the larger items (school/ARISS gear, the loaner library, youth camp sponsorship) are good fits for ARRL Club Grants or ARDC grants, which can bring the club's own cost close to zero.
+:::

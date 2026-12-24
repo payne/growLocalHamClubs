@@ -1,0 +1,7 @@
+---
+title: "About AARC"
+description: "What the club does today, from its own website."
+format: html
+---
+
+{{< include _partials/_club.qmd >}}

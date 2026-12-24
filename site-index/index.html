@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Growing Local Ham Clubs: AARC &amp; BARC</title>
+<meta name="description" content="Cited ideas, cost estimates and cooperation plans for growing active, younger membership in the Ak-Sar-Ben and Bellevue amateur radio clubs.">
+<style>
+  :root { --aarc:#1f4e79; --barc:#7a1f2b; --ink:#1d232a; --muted:#5b6670; --bg:#f6f7f9; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e9edf1; --muted:#aab4bd; --bg:#14181c; } .card{background:#1d2329 !important;} }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  header { background: linear-gradient(120deg, var(--aarc), var(--barc)); color:#fff; padding: 3.5rem 1.25rem 3rem; text-align:center; }
+  header h1 { margin:0 0 .5rem; font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing:-.02em; }
+  header p { margin:0 auto; max-width: 46rem; opacity:.92; font-size: 1.1rem; }
+  main { max-width: 64rem; margin: -2rem auto 3rem; padding: 0 1.25rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.25rem; }
+  .card { background:#fff; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.08); padding: 1.6rem; border-top: 6px solid var(--c); display:flex; flex-direction:column; }
+  .card h2 { margin:.1rem 0 .25rem; color: var(--c); font-size:1.45rem; }
+  .card .call { font-weight:700; color:var(--muted); font-size:.9rem; letter-spacing:.06em; }
+  .card p { color: var(--muted); flex:1; }
+  .btns { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.5rem; }
+  a.btn { text-decoration:none; padding:.55rem .95rem; border-radius: 8px; font-weight:600; font-size:.95rem; }
+  a.primary { background: var(--c); color:#fff; }
+  a.ghost { border: 2px solid var(--c); color: var(--c); }
+  section.coop { margin-top: 2rem; padding: 1.5rem; border-radius: 14px; background: rgba(127,127,127,.08); }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding: 0 1rem 2rem; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Growing Local Ham Clubs</h1>
+  <p>How Omaha's <strong>Ak-Sar-Ben ARC</strong> and Bellevue's <strong>Bellevue ARC</strong> can attract more active and younger members, and how the two clubs can grow the hobby together.</p>
+</header>
+<main>
+  <div class="grid">
+    <div class="card" style="--c:var(--aarc)">
+      <span class="call">K0USA · OMAHA</span>
+      <h2>Ak-Sar-Ben Amateur Radio Club</h2>
+      <p>16 cited ideas with cost estimates: mentoring and bootcamps, MeshCore as a gateway, youth licensing, schools and ARISS, Scouting, grants, and more.</p>
+      <div class="btns">
+        <a class="btn primary" href="AARCwebReport/">Read the AARC report</a>
+        <a class="btn ghost" href="AARCwebReport/AARC-report.pdf">PDF</a>
+      </div>
+    </div>
+    <div class="card" style="--c:var(--barc)">
+      <span class="call">W0WYV · BELLEVUE</span>
+      <h2>Bellevue Amateur Radio Club</h2>
+      <p>14 cited ideas with cost estimates: Scouts to licensees, Offutt outreach, Bellevue schools, delivering BARC's +5%/yr plan, plus ~90 ideas for 2027 meeting programs.</p>
+      <div class="btns">
+        <a class="btn primary" href="BARCwebReport/">Read the BARC report</a>
+        <a class="btn ghost" href="BARCwebReport/BARC-report.pdf">PDF</a>
+        <a class="btn ghost" href="BARCwebReport/programs.html">2027 programs</a>
+      </div>
+    </div>
+  </div>
+  <section class="coop">
+    <h2 style="margin-top:0">Different strengths, one metro</h2>
+    <p>AARC is strong in public service, events and its web presence. BARC is strong in youth Scouting, NTS traffic handling and strategic planning. Both reports include the same section on how the clubs differ, how they can avoid stepping on each other (a shared calendar, staggered VE sessions, a lead club for outreach), and joint projects such as a metro new-ham bootcamp, a shared Elmer roster, an interoperable mesh network and a joint grant proposal.</p>
+    <div class="btns">
+      <a class="btn ghost" style="--c:var(--aarc)" href="AARCwebReport/cooperation.html">Read the cooperation plan</a>
+    </div>
+  </section>
+</main>
+<footer>
+  Prepared 2026-12-24 with Claude Code and built with <a href="https://quarto.org">Quarto</a>. Not an official publication of either club.
+  · <a href="https://github.com/payne/growLocalHamClubs">Source on GitHub</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+glance-margin: true
+format:
+  html: default
+  typst:
+    papersize: us-letter
+    toc: false
+    toc-depth: 2
+    margin:
+      left: 0.95in
+      right: 0.8in
+      y: 0.8in
+    fontsize: 10.5pt
+    include-in-header:
+      text: |
+        #set page(background: {
+          place(left + top, rect(width: 0.42in, height: 100%, fill: rgb("#7a1f2b")))
+          place(left + top, dx: 0.42in, rect(width: 0.05in, height: 100%, fill: rgb("#2f7d6d")))
+          place(left + horizon, dx: 0.12in, rotate(-90deg, reflow: true, text(fill: white, size: 8.5pt, tracking: 1.5pt, weight: "bold")[BARC · W0WYV · GROWING ACTIVE & YOUNGER MEMBERSHIP]))
+        })
+        #show heading: set text(fill: rgb("#7a1f2b"))
+        #show link: set text(fill: rgb("#7a1f2b"))

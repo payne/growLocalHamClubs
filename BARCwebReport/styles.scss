@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+$primary: #7a1f2b;
+$navbar-bg: #7a1f2b;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$link-color: $primary;
+
+/*-- scss:rules --*/
+.sidebar-navigation .sidebar-item .active, .sidebar nav[role=doc-toc] ul>li>a.active { color: #7a1f2b !important; font-weight: 600; }
+.quarto-title-banner, h1.title { letter-spacing: -0.01em; }
+h2 { border-bottom: 2px solid #2f7d6d; padding-bottom: .2rem; }
+.quarto-grid-item .card-title { font-size: 1.05rem; font-weight: 600; }
+.quarto-grid-item .card-text { font-size: .9rem; }
+table { font-size: .92rem; }
+@media (max-width: 576px) { table { font-size: .82rem; } }

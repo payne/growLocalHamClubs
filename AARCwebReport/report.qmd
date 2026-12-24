@@ -1,0 +1,149 @@
+---
+title: "AARC: Growing an Active, Younger Membership"
+subtitle: "Ak-Sar-Ben Amateur Radio Club (K0USA), Omaha, Nebraska: ideas, sources and cost estimates"
+date: 2026-12-24
+author: "growLocalHamClubs project"
+format:
+  typst:
+    output-file: AARC-report.pdf
+    papersize: us-letter
+    toc: true
+    toc-depth: 1
+    margin:
+      left: 0.95in
+      right: 0.8in
+      y: 0.8in
+    fontsize: 10.5pt
+    include-in-header:
+      text: |
+        #set page(background: {
+          place(left + top, rect(width: 0.42in, height: 100%, fill: rgb("#1f4e79")))
+          place(left + top, dx: 0.42in, rect(width: 0.05in, height: 100%, fill: rgb("#e8a33d")))
+          place(left + horizon, dx: 0.12in, rotate(-90deg, reflow: true, text(fill: white, size: 8.5pt, tracking: 1.5pt, weight: "bold")[AARC · K0USA · GROWING ACTIVE & YOUNGER MEMBERSHIP]))
+        })
+        #show heading: set text(fill: rgb("#1f4e79"))
+        #show link: set text(fill: rgb("#1f4e79"))
+---
+
+# Executive summary
+
+{{< include _partials/_summary.qmd >}}
+
+{{< pagebreak >}}
+
+# Cost summary
+
+{{< include _partials/_costs_report.qmd >}}
+
+{{< pagebreak >}}
+
+# About AARC
+
+{{< include _partials/_club.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 1: Structured Elmer (Mentor) Program + "Ham Bootcamp"
+
+{{< include _partials/_idea01.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 2: Get-On-The-Air (GOTA) Operating Nights
+
+{{< include _partials/_idea02.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 3: MeshCore / Meshtastic as a Gateway for Younger Makers
+
+{{< include _partials/_idea03.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 4: Make Youth & Students Free; Push Youth Licensing
+
+{{< include _partials/_idea04.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 5: School, STEM & Makerspace Partnerships (incl. ARISS)
+
+{{< include _partials/_idea05.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 6: Scouting: JOTA, Radio Merit Badge, Kids Day
+
+{{< include _partials/_idea06.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 7: Apply for ARRL Club Grants and ARDC Grants
+
+{{< include _partials/_idea07.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 8: Scheduled, Family-Friendly POTA Outings
+
+{{< include _partials/_idea08.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 9: Discord, Hybrid Meetings, Short-Form Video
+
+{{< include _partials/_idea09.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 10: Meeting Format & Timing for Working People and Families
+
+{{< include _partials/_idea10.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 11: Expand the Equipment Loan Library
+
+{{< include _partials/_idea11.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 12: Build Nights / Kit Building
+
+{{< include _partials/_idea12.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 13: College Club Partnership (UNO, Creighton, MCC, UNL)
+
+{{< include _partials/_idea13.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 14: Measure It: Age, Activity, and Retention Metrics
+
+{{< include _partials/_idea14.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 15: Re-activate Inactive Local Licensees
+
+{{< include _partials/_idea15.qmd >}}
+
+{{< pagebreak >}}
+
+# Idea 16: Youth Leadership + YOTA Camp Sponsorship
+
+{{< include _partials/_idea16.qmd >}}
+
+{{< pagebreak >}}
+# AARC and BARC: different strengths, one metro
+
+{{< include _partials/_cooperation.qmd >}}
+
+{{< pagebreak >}}
+
+# Sources
+
+{{< include _partials/_sources.qmd >}}

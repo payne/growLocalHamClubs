@@ -1,0 +1,13 @@
+---
+title: "Idea 3: MeshCore / Meshtastic as a Gateway for Younger Makers"
+description: "Use the current interest in LoRa mesh to bring younger tech hobbyists through the door, then guide them toward a license. Estimated cost: $300–$900 one-time."
+cost: "$300–$900 one-time"
+order: 3
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](03-mesh-networking-gateway.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../AARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea03.qmd >}}

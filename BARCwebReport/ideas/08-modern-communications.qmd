@@ -1,0 +1,13 @@
+---
+title: "Idea 8: Discord, Facebook, Short Video, and Hybrid Meetings"
+description: "Reach younger people where they talk, and let shift workers (including Offutt personnel) take part remotely. Estimated cost: $0–$450 / year."
+cost: "$0–$450 / year"
+order: 8
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this idea as PDF](08-modern-communications.pdf){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-richtext'></i> Full report PDF](../BARC-report.pdf){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include ../_partials/_idea08.qmd >}}
