@@ -15,7 +15,7 @@ BARC meets 11 times in 2027 (3rd Thursday, no December meeting). As of 2026-12-2
 | Nov 18 | *open* | |
 | TBD | **Panel: DMR, D-STAR, Fusion, P25 and M17** | Planned, not yet listed |
 
-That leaves **7 open slots** after the digital-voice panel. Below are about 90 candidate topics. Each carries tags for who it serves:
+That leaves **7 open slots** after the digital-voice panel. Below are about 125 candidate topics, including a section of **remote presenters** from the ARRL and hamfest world. Each carries tags for who it serves:
 
 - 🟢 newcomer-friendly
 - 🔧 hands-on
@@ -23,6 +23,7 @@ That leaves **7 open slots** after the digital-voice panel. Below are about 90 c
 - 🚨 emcomm / public service
 - 🧪 technical deep dive
 - 🎤 guest speaker
+- 🌐 remote presenter (Zoom or another video link)
 
 Programs that are hands-on and newcomer-friendly do double duty: they also serve the club's growth goals (see the Ideas section).
 
@@ -146,20 +147,89 @@ Programs that are hands-on and newcomer-friendly do double duty: they also serve
 92. **Planning your station's future**: documenting gear and helping your family handle it someday (silent-key planning). 🟢
 93. **How BARC works**: budget, repeater costs, and how to volunteer. Useful just before elections. 🟢
 
+## Remote presenters: the ARRL and the hamfest world
+
+A remote speaker lets BARC book national-level talent at no travel cost. A Bellevue Thursday at 7:30 PM Central is 8:30 PM Eastern and 5:30 PM Pacific, which works for presenters on either coast.
+
+::: {.callout-important title="How to ask the ARRL"}
+ARRL's **Speakers Bureau** says it is "unable to fulfill requests for speakers for radio club meetings." Instead it points clubs to the **ARRL Learning Network** recordings, which affiliated clubs may show at meetings and follow with a discussion. — [ARRL Speakers Bureau](https://www.arrl.org/speakers-bureau); [ARRL Learning Network](https://www.arrl.org/ARRL-Learning-Network)
+
+Two ways to still get a live ARRL voice:
+
+- Invite a **Division or Section official**. Directors do give club Zoom talks: Pacific Division Director Kristen McIntyre K6WX spoke to the Stanford club. — [W6YX](https://w6yx.stanford.edu/news@start=20.html)
+- Make the night a **joint metro meeting** with AARC, SWIARC and other clubs, which is a bigger audience and a stronger request. ARRL asks for 6–8 weeks of lead time.
+:::
+
+### ARRL
+
+94. **ARRL Learning Network watch party** with a pick-your-topic recording (RFI, antennas, contesting, emcomm, licensing), followed by a local panel discussion. ARRL approves this format for club meetings. — [Learning Network](https://www.arrl.org/ARRL-Learning-Network) 🌐🟢
+95. **A Division Director from outside the Midwest** comparing how other regions grow clubs. Different from March's Midwest Division visit. 🌐🎤
+96. **ARRL Lab and RFI engineering**: how the League's lab tests gear and helps hams resolve interference (watch a Learning Network recording, or request a live speaker through the Speakers Bureau). — [Speakers Bureau](https://www.arrl.org/speakers-bureau) 🌐🧪
+97. **ARRL Emergency Management**: what national ARES and Served Agency agreements mean for Sarpy County. 🌐🚨
+98. **ARRL Education & Technology Program / Teachers Institute**: how BARC can help Bellevue teachers bring radio into class (supports Idea 3). — [ARRL ETP](https://www.arrl.org/education-technology-program) 🌐🎓
+99. **ARRL VEC**: how exam sessions work behind the scenes, remote and online testing, and running a youth-friendly session. 🌐🟢
+100. **Meet a *QST* author**: invite the writer of a recent *QST* or *QEX* article that members liked to present it and take questions. 🌐🧪
+101. **ARRL Club Grant reviewers or recent winners**: what a winning club proposal looks like (supports Idea 12). — [ARRL Club Grant Program](https://www.arrl.org/club-grant-program) 🌐
+
+### Hamfests and expos
+
+102. **Hamvention forum encore**: pick a forum from Hamvention 2026 (DXpedition, HamSCI, youth, digital, antennas) and invite its presenter to give it again by Zoom. The full forum schedule lists names and topics. — [Hamvention 2026 forums (PDF)](https://hamvention.org/wp-content/uploads/2026/04/HVF_2026_Combined.pdf); [ARRL: forums for every ham](https://www.arrl.org/news/dayton-hamvention-2026-offers-forums-for-every-ham) 🌐🎤
+103. **Behind the scenes of Hamvention**: a Dayton Amateur Radio Association volunteer on how the world's largest hamfest runs, with lessons for a Bellevue swap meet or "spring cleanup." — [ARRL: 2026 Hamvention wrap-up](https://www.arrl.org/news/2026-hamvention-wrap-up-weather-or-not) 🌐
+104. **A DXpedition team member**, live: how a rare-entity operation is planned, funded and run. Hamvention 2026 featured the Desecheo DXpedition. 🌐🟢
+105. **A Contest University instructor** (CTU runs alongside Hamvention): station optimization, SO2R, or "your first serious contest." 🌐🧪
+106. **The ARRL National Convention at Huntsville Hamfest (August 2026)**: invite a forum speaker for a fall encore. — [ARRL Expo / National Convention](https://www.arrl.org/arrl-expo) 🌐
+107. **QSO Today Virtual Ham Expo presenters**: an all-online expo, so its speakers are already set up for remote talks. Ask the host, Eric Guth 4Z1UG, for recommendations. — [ARRL: QSO Today Expo speaker lineup](https://www.arrl.org/news/qso-today-virtual-ham-expo-announces-full-lineup-of-speakers) 🌐🎤
+108. **Hamfest vendors and makers**: an engineer from a radio, antenna or kit maker on "how an SDR transceiver works," kept educational rather than a sales pitch. 🌐🧪
+
+### National organizations
+
+109. **TAPR**: open-source digital radio and SDR projects, a natural follow-on to the digital-voice panel. — [TAPR at Hamvention 2026](https://tapr.org/tapr-at-2026-hamvention/) 🌐🧪
+110. **ARDC**: how their grants work and which club projects they fund. — [ARDC at Hamvention 2026](https://www.ardc.net/?p=11414) 🌐
+111. **HamSCI researchers**: ionospheric science and how members can contribute data. — [HamSCI at Hamvention 2026](https://www.hamsci.org/article/hamsci-hamvention-2026-schedule-and-map) 🌐🧪🎓
+112. **AMSAT**: satellite status and how to work your first bird. AMSAT speakers already present to clubs online. — [N8HM AMSAT talk to Barnstable ARC (online)](https://ema.arrl.org/2021/04) 🌐🎓
+113. **Radio Club of America youth programs**: how young hams are being recruited nationally. Hamvention 2026 had an RCA youth forum. 🌐🎓
+114. **Parks on the Air and Summits on the Air program leaders**: what's new, and tips for activators in flat states like Nebraska. — [POTA](https://parksontheair.com/) 🌐🟢
+115. **CWops / CW Academy advisor**: how adults learn Morse code in eight weeks, with the next class sign-up dates. — [CWops](https://cwops.org/) 🌐🟢
+116. **M17 Project developer**: the deep-dive companion to the panel. — [M17 Project](https://m17project.org/) 🌐🧪
+117. **IEEE MOVE Radio Club online talks**: IEEE hosts public ham-radio webinars, such as a big-gun contest-station story by K3LR and online tunable SDR receivers. Co-host a viewing, or invite those speakers. — [IEEE MOVE Radio Club: K3LR](https://events.vtools.ieee.org/event/register/443306); [online SDR receivers](https://events.vtools.ieee.org/m/489554) 🌐🧪
+
+### Authors, podcasters and YouTubers
+
+118. **Antenna author John Portune W6NBC**, cited as a favorite Zoom speaker for clubs on antenna building. — [OnAllBands](https://onallbands.com/?p=8980) 🌐🔧
+119. **A ham YouTuber**, such as Josh Nass KI6NAZ (*Ham Radio Crash Course*), who moderated the Desecheo forum at Hamvention 2026: on making ham radio approachable for newcomers. 🌐🟢🎓
+120. **A ham podcaster**, such as Eric Guth 4Z1UG (*QSO Today*): the stories behind 400+ ham interviews. 🌐🟢
+121. **A licensing and CW author**, such as Dan Romanchik KB6NU (No-Nonsense study guides): teaching the Technician class in 2027. — [KB6NU](https://www.kb6nu.com/) 🌐🟢
+122. **A space weather forecaster who is also a ham**: what the declining solar cycle means for 2027–2030 HF. 🌐🧪
+
+### Club-to-club
+
+123. **Sister-club Zoom exchange**: a joint meeting with a club in another state or country. Each club presents its signature activity (BARC: Radio Scouting and NTS). 🌐🟢
+124. **College club guest night**: a student-run university club (UW, Penn, Harvard) on how they revived their clubs. — [UW W7YD](https://depts.washington.edu/w7yd) 🌐🎓
+125. **A YOTA camp alumnus or a young ham elsewhere** on why they stuck with the hobby (see also #68). 🌐🎓
+
+### Making remote nights work
+
+- **Equipment:** a laptop, the Masonic Lodge projector or a TV, and a conference speakerphone with a room mic so the presenter can hear questions. *Cost: ~$100–$250 one-time if the club has no speakerphone; Zoom Pro ~$150–$200/yr, or $0 if the presenter hosts.*
+- **Run a tech check a week ahead** with the presenter. Make them co-host so they can share their screen. Run club business *before* connecting them. — [OnAllBands: Zoom presenters](https://www.onallbands.com/?p=12085)
+- **Open it to the metro:** invite AARC and other clubs to join by Zoom, and record the talk (with permission) for the club's YouTube.
+- **Say thanks:** send a club QSL card or a BARC shirt. An honorarium is optional ($0–$100).
+- **Keep a backup:** have an ARRL Learning Network recording ready in case the internet link fails.
+
 ## A possible 2027 calendar
 
 This mixes technical depth with newcomer appeal and lines up with the ham-radio calendar.
 
 | Date | Suggested program | Why then |
-|-----|-------------------------------------------------------|--------------------------------------------------|
+|------|----------------------------------------------------|----------------------------------------------------|
 | Feb 18 | **Digital-voice panel: DMR, D-STAR, Fusion, P25, M17** | Indoor winter month. Builds on January's radio-programming talk. |
 | May 20 | **Field Day planning + build an EFHW** (topics 24, 45) | Field Day is June 26–27, 2027 |
 | Jun 17 | **POTA activation how-to** (37), with Kids Day the weekend after (June 19) | Summer park season; youth hook |
 | Jul 15 | **Working FM satellites with a handheld**, with a live pass in the parking lot (17) | Long evenings; Field Day recap first |
-| Aug 19 | **Hotspots and codeplugs night** (1) *or* **Winlink** (4) | Hands-on follow-up to the panel; or emcomm prep before the SET |
+| Aug 19 | **Remote night: Hamvention forum encore** (102) *or* **Hotspots and codeplugs** (1) | Mid-summer is a good fit for a national speaker; alternatively a hands-on follow-up to the panel |
 | Sep 16 | **Fox hunting: build a Yagi, then hunt** (43) | Before JOTA (Oct 15–17, 2027); great for Scouts |
 | Oct 21 | **Sarpy County Emergency Management or NWS guest** (51/70) | After the October SET; plan next spring's spotter training |
 | Nov 18 | **Swap meet, show-and-tell, and Winter Field Day prep** (81, 46) | Social year-end meeting before the December break |
+| *Backup* | **ARRL Learning Network watch party** (94) | Keep one ready for weather cancellations or a speaker who drops out |
 
 ::: {.callout-tip title="Making programs pull in new members"}
 - **Poll members** on Groups.io: list 15 topics and let members vote for their top 3.

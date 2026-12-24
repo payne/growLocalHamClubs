@@ -295,7 +295,7 @@ def main(key):
     if has_programs:
         prog_page.write_text(
             "---\ntitle: \"2027 Meeting Program Ideas\"\n"
-            "description: \"About 90 candidate topics for BARC's 2027 monthly meeting programs, plus a draft calendar.\"\nformat: html\n---\n\n"
+            "description: \"About 125 candidate topics (including remote presenters) for BARC's 2027 monthly meeting programs, plus a draft calendar.\"\nformat: html\n---\n\n"
             "{{< include _partials/_programs.qmd >}}\n"
         )
     elif prog_page.exists():

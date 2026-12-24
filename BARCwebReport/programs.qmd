@@ -1,6 +1,6 @@
 ---
 title: "2027 Meeting Program Ideas"
-description: "About 90 candidate topics for BARC's 2027 monthly meeting programs, plus a draft calendar."
+description: "About 125 candidate topics (including remote presenters) for BARC's 2027 monthly meeting programs, plus a draft calendar."
 format: html
 ---
 

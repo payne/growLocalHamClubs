@@ -17,7 +17,7 @@ Each site has:
 - the shared **AARC ↔ BARC cooperation** analysis
 - a full list of sources
 
-The BARC site also has about 90 suggested 2027 meeting-program topics with a draft calendar.
+The BARC site also has about 125 suggested 2027 meeting-program topics (including remote presenters from the ARRL and hamfest world) with a draft calendar.
 
 ## Repository layout
 

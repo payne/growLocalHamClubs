@@ -1,4 +1,4 @@
-65 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
+82 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
 
 ::: {.callout-note title="How much to trust these"}
 ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sources. Forums, podcasts and opinion pieces are anecdotal. No controlled studies were found on what makes clubs grow younger or more active.
@@ -15,6 +15,7 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 **ardc.net**
 
+- [ARDC at Hamvention 2026](https://www.ardc.net/?p=11414)
 - [ARDC](https://www.ardc.net/?p=9726)
 - [ARDC grants](https://www.ardc.net/apply/grants/)
 - [ARYO youth outreach grant](https://www.ardc.net/apply/grants/2024-grants/grant-aryo-amateur-radio-youth-outreach/)
@@ -26,7 +27,9 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 **arrl.org**
 
+- [ARRL Learning Network](https://www.arrl.org/ARRL-Learning-Network)
 - [ARRL club listing: Bellevue ARC](https://www.arrl.org/Groups/view/bellevue-arc)
+- [ARRL Expo / National Convention](https://www.arrl.org/arrl-expo)
 - [ARRL Club Grant Program](https://www.arrl.org/club-grant-program)
 - [ARRL Club News, Oct 2025](https://www.arrl.org/clubletterissue?issue=2025-10-21)
 - [ETP](https://www.arrl.org/education-technology-program)
@@ -36,11 +39,15 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 - [Kemmerer, QST Jan 2020 (PDF)](https://www.arrl.org/files/file/QST/This%20Month%20in%20QST/January%202020/Kemmerer.pdf)
 - [Kemmerer, QST Oct 2020 (PDF)](https://www.arrl.org/files/file/QST/This%20Month%20in%20QST/October2020/Kemmerer.pdf)
 - [ARRL JOTA](https://www.arrl.org/jamboree-on-the-air-jota)
+- [ARRL: 2026 Hamvention wrap-up](https://www.arrl.org/news/2026-hamvention-wrap-up-weather-or-not)
 - [ARRL News](https://www.arrl.org/news/arrl-club-grant-program-awards-a-half-million-dollars-to-grow-ham-radio)
+- [ARRL: forums for every ham](https://www.arrl.org/news/dayton-hamvention-2026-offers-forums-for-every-ham)
 - [ARRL: It Takes a Club](https://www.arrl.org/news/it-takes-a-club)
+- [ARRL: QSO Today Expo speaker lineup](https://www.arrl.org/news/qso-today-virtual-ham-expo-announces-full-lineup-of-speakers)
 - [ARRL Elmer's Guide](https://www.arrl.org/news/youth-hamradio-fun-an-elmer-s-guide-to-explaining-ham-radio)
 - [ARRL: YOTA camp](https://www.arrl.org/news/youth-on-the-air-camp-coming-to-the-americas)
 - [ARRL Radio Scouting](https://www.arrl.org/radio-scouting)
+- [ARRL Speakers Bureau](https://www.arrl.org/speakers-bureau)
 - [arrl.org/ti](https://www.arrl.org/ti)
 - [What ARISS Offers](https://www.arrl.org/what-does-ariss-offer)
 - [ARRL Youth Licensing Grant](https://www.arrl.org/youth-licensing-grant-program)
@@ -75,6 +82,10 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [YARC Discord](https://discord.com/servers/young-amateurs-radio-club-675545015375888393)
 
+**ema.arrl.org**
+
+- [N8HM AMSAT talk to Barnstable ARC (online)](https://ema.arrl.org/2021/04)
+
 **en.wikipedia.org**
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Amateur_radio_operator)
@@ -84,6 +95,11 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [Essex Ham](https://www.essexham.co.uk/meshtastic-and-ham-radio)
 
+**events.vtools.ieee.org**
+
+- [IEEE MOVE Radio Club: K3LR](https://events.vtools.ieee.org/event/register/443306)
+- [online SDR receivers](https://events.vtools.ieee.org/m/489554)
+
 **groups.google.com**
 
 - [UPenn](https://groups.google.com/a/seas.upenn.edu/g/wireless/c/Y0bnd-HaGRI)
@@ -92,10 +108,19 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [HamSCI](https://hamsci.org/)
 - [HamSCI YOTA poster (PDF)](https://hamsci.org/sites/default/files/pages/hamsci_workshop_2024/posters/P01_Roberts_Romero_YOTA.pdf)
+- [HamSCI at Hamvention 2026](https://www.hamsci.org/article/hamsci-hamvention-2026-schedule-and-map)
+
+**hamvention.org**
+
+- [Hamvention 2026 forums (PDF)](https://hamvention.org/wp-content/uploads/2026/04/HVF_2026_Combined.pdf)
 
 **k2bsa.net**
 
 - [K2BSA](http://www.k2bsa.net/)
+
+**kb6nu.com**
+
+- [KB6NU](https://www.kb6nu.com/)
 
 **kk6uc.ucsd.edu**
 
@@ -132,6 +157,11 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 - [BPS $2M grant](https://www.offutt.af.mil/News/Article-Display/Article/3579773/bellevue-public-schools-taking-flight-with-2-million-grant/)
 - [Offutt: USACE STEM workshop](https://www.offutt.af.mil/News/Article/2077529/offutt-hosts-usace-stem-workshop)
 
+**onallbands.com**
+
+- [OnAllBands](https://onallbands.com/?p=8980)
+- [OnAllBands: Zoom presenters](https://www.onallbands.com/?p=12085)
+
 **parksontheair.com**
 
 - [Parks on the Air](https://parksontheair.com/)
@@ -161,6 +191,10 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [STEM Ecosystems: Omaha](https://stemecosystems.org/ecosystem/omaha-stem-ecosystem/)
 
+**tapr.org**
+
+- [TAPR at Hamvention 2026](https://tapr.org/tapr-at-2026-hamvention/)
+
 **thefederalist.com**
 
 - [The Federalist (opinion)](https://thefederalist.com/2023/08/30/part-social-media-and-part-preppers-paradise-ham-radio-is-the-perfect-hobby/)
@@ -168,6 +202,10 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 **unomaha.edu**
 
 - [UNO STEM TRAIL Center](https://www.unomaha.edu/academic-affairs/stem-trail-center)
+
+**w6yx.stanford.edu**
+
+- [W6YX](https://w6yx.stanford.edu/news@start=20.html)
 
 **weather.gov**
 

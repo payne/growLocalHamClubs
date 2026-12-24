@@ -178,3 +178,31 @@ Mid-task follow-up:
 - Flagged to the user:
   - the April 2027 program date error (04-18 should be 04-15)
   - the legacy bellevuearc.org site should redirect to bellevuearc.net
+
+# Part 3: Remote presenters for BARC 2027 programs
+
+## User request (verbatim)
+> For BARC technical programs -- add potential programs to the list that involve a remote presenter. Perhaps someone from the ARRL or ham fest world.
+
+## Research (WebSearch, standard mode)
+1. `ham radio club Zoom speakers list remote presenters for club meetings`:
+   - ARRL Speakers Bureau and ARRL Learning Network
+   - W6NBC named as a favorite club Zoom speaker (OnAllBands)
+   - ARRL Pacific Division Director K6WX gave a Zoom talk to Stanford's W6YX
+   - Zoom meeting-running tips
+2. `ARRL speakers bureau club meeting presentation staff remote`: ARRL states it is "unable to fulfill requests for speakers for radio club meetings." Affiliated clubs may show Learning Network recordings at meetings. Speaker requests need 6–8 weeks of lead time.
+3. `Hamvention forums speakers 2026 QSO Today Ham Expo presenters Contest University`:
+   - Hamvention 2026 forum schedule PDF, including the Desecheo DXpedition forum (moderated by KI6NAZ), HamSCI, and the Radio Club of America youth forum
+   - TAPR and ARDC at Hamvention 2026
+   - the ARRL National Convention at Huntsville Hamfest (August 2026)
+   - QSO Today Virtual Ham Expo
+   - IEEE MOVE Radio Club online talks
+
+## Changes
+- `notes/barc/programs-2027.qmd`:
+  - added the 🌐 remote-presenter tag
+  - added the section "Remote presenters: the ARRL and the hamfest world": 32 new topics (#94–#125) in five groups (ARRL; hamfests and expos; national organizations; authors, podcasters and YouTubers; club-to-club), with a callout explaining the ARRL Speakers Bureau limit and how to work within it, plus "Making remote nights work" tips with costs
+  - the draft calendar now suggests a remote Hamvention-forum encore for Aug 19 and keeps a Learning Network watch party as a backup
+- Topic-count wording ("~90" → "~125") was updated in `tools/gen_site.py`, `site-index/index.html` and `README.md`.
+- Named individuals are used only as examples drawn from the sources (or as well-known public creators). The list doesn't claim anyone has agreed to present.
+- Rebuilt with `./build.sh` with no warnings. The BARC report PDF is now 33 pages.
