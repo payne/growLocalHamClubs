@@ -163,3 +163,18 @@ Mid-task follow-up:
 - Part 1's root `README.md`, `ideas/` and `sources.md` moved under `notes/aarc/`. A new root `README.md` describes the repo.
 - `.gitignore` excludes `*/_site/` and `.quarto/`. The published copy is `docs/`.
 - The memory notes saved for future sessions record the user's BARC role and the project layout.
+
+## Publishing
+- Ran `git init` on branch `main` and made the first commit.
+- `gh repo create growLocalHamClubs --public --source . --push` created <https://github.com/payne/growLocalHamClubs>. It's public because free GitHub Pages needs a public repo, and the user asked for the sites to be served on Pages.
+- Pages was enabled from `main` `/docs` (`gh api -X POST repos/payne/growLocalHamClubs/pages`), and the build status came back `built`.
+- Verified HTTP 200 with curl for the landing page, both sites, the BARC programs page, both full PDFs, sample single-idea PDFs and the cooperation page:
+  - <https://payne.github.io/growLocalHamClubs/>
+  - <https://payne.github.io/growLocalHamClubs/AARCwebReport/>
+  - <https://payne.github.io/growLocalHamClubs/BARCwebReport/>
+
+## Part 2 result summary (as reported to user)
+- Two responsive Quarto sites with full and single-idea PDFs, a shared cooperation analysis, and a BARC 2027 program brainstorm (93 topics plus a draft calendar), published on GitHub Pages.
+- Flagged to the user:
+  - the April 2027 program date error (04-18 should be 04-15)
+  - the legacy bellevuearc.org site should redirect to bellevuearc.net
