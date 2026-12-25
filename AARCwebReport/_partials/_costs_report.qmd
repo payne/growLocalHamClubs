@@ -1,5 +1,5 @@
 | # | Idea | Estimated cost |
-|---:|----------------------------------------------------------------|-------------------------------------------|
+|-----------:|-----------------------------------------------------------|----------------------------------------|
 | 1 | Structured Elmer (Mentor) Program + "Ham Bootcamp" | $0–$300 / year |
 | 2 | Get-On-The-Air (GOTA) Operating Nights | $0–$500 / year |
 | 3 | MeshCore / Meshtastic as a Gateway for Younger Makers | $300–$900 one-time |

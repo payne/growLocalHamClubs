@@ -206,3 +206,36 @@ Mid-task follow-up:
 - Topic-count wording ("~90" → "~125") was updated in `tools/gen_site.py`, `site-index/index.html` and `README.md`.
 - Named individuals are used only as examples drawn from the sources (or as well-known public creators). The list doesn't claim anyone has agreed to present.
 - Rebuilt with `./build.sh` with no warnings. The BARC report PDF is now 33 pages.
+
+# Part 4: Draft ARDC grant proposal for a Camp Cedars Scout station
+
+## User requests (verbatim)
+> For BARC draft a grant proposal to the ARDC.net for https://campcedars.org/ because the camp is adding a new building with a good Internet connection.  Because of this BARC, who has had a presence teaching the radio merit badge for years, is asking for help outfitting a station with an ICOM 7300 Mk II and an Icom 7110.  Both radios will allow scouts to operate in person, and once licensed, operate the station remotely using https://explore.ishareradio.com/ (or other reservation software).   Cite previous ARDC.net grants both in reasoning and precident.  Explain how BARC and the scouts could make the grant proposal stronger.  Seems to me that it's good that scouts can use the station in person and then use it along with their parents and siblilngs (via the Internet) when they get home.  Additionally, other people in the area might use it as time is available.
+
+> Publish this grant proposal as a website under BARC and have a nice PDF version too.  Include references.
+
+## Research
+- WebSearch (standard), with these findings:
+  - **ARDC Scout grants:** Mataguay Scout Ranch ($15,048, Mar 2026), K2BSA, Radio Scouting WB4SA, WB6BSA, Alameda Sea Scouts.
+  - **ARDC remote-station grants:** Gator ARC, Thanet (UK), North Middle School.
+  - **ARDC application rules:** 2027 deadlines are Jan 15, Apr 1, Jul 1 and Sep 1; review takes 60–120 days; about 30% of proposals are funded; contingency plus indirect costs are capped at 20%; grantees must be 501(c)(3) or use a fiscal sponsor; funded work must be open access.
+  - **Icom IC-7110:** unveiled at Ham Fair in August 2026; DX Engineering lists it at $1,899.99, with an estimated ship date of Feb 4, 2027.
+  - **IC-7300MK2:** about $1,499.95 at launch, with LAN remote via RS-BA1 V2.
+  - **iShareRadio:** WebSearch (extended), docs, DXZone and Zero Retries all say it **currently supports only Flex SDRs**, so it can't run either Icom radio today. This is flagged prominently, and RS-BA1 V2 and wfview are offered as Icom alternatives.
+- The web-fetch agent read 10 ARDC grant and policy pages for amounts, dates and wording. The Cal Poly page returned 404 and was dropped.
+- curl read campcedars.org: the camp is 350+ acres on the bluffs above the Platte near Fremont, has a STEM Center, and runs five weeks of camp in 2027 (June 13–July 24). The Camp Cedars leader-guide PDFs were no longer available.
+
+## Changes
+- New `notes/barc/grant-ardc-camp-cedars.qmd`:
+  - at-a-glance table and two "settle before submitting" warnings
+  - Part A, the draft proposal: summary, organizations, need, station, remote access, who may operate (FCC 97.109 and 97.115), activities, outcomes, timeline, a budget of about $10,900 with a tower option up to $12,500+, sustainability, and an ARDC precedent table
+  - Part B: fit with each ARDC review criterion
+  - Part C: 20 ways to strengthen the proposal
+  - Part D: open questions
+  - 29 numbered references
+- `tools/gen_site.py`:
+  - new `grant-camp-cedars.qmd` page (HTML + Typst PDF `grant-camp-cedars.pdf`) with a navbar item "Grant Draft", a sidebar entry, buttons on the home and downloads pages, and its links counted in Sources
+  - a minimum column width in `widen_tables`
+- Links added in `site-index/index.html` and `README.md`.
+- Unknowns are kept as **[bracketed]** placeholders: BARC's 501(c)(3) status, merit badge counts, bandwidth, tower availability, callsign.
+- Rebuilt with no warnings. The grant PDF is 11 pages, and the BARC site now cites 110 sources.

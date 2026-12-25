@@ -6,6 +6,7 @@ How two neighboring Nebraska amateur radio clubs can attract more **active** mem
 |---|---|---|
 | **Ak-Sar-Ben ARC** (K0USA), Omaha | <https://payne.github.io/growLocalHamClubs/AARCwebReport/> | [AARC-report.pdf](https://payne.github.io/growLocalHamClubs/AARCwebReport/AARC-report.pdf) |
 | **Bellevue ARC** (W0WYV), Bellevue | <https://payne.github.io/growLocalHamClubs/BARCwebReport/> | [BARC-report.pdf](https://payne.github.io/growLocalHamClubs/BARCwebReport/BARC-report.pdf) |
+| BARC draft ARDC grant: Camp Cedars station | <https://payne.github.io/growLocalHamClubs/BARCwebReport/grant-camp-cedars.html> | [grant-camp-cedars.pdf](https://payne.github.io/growLocalHamClubs/BARCwebReport/grant-camp-cedars.pdf) |
 
 Landing page: <https://payne.github.io/growLocalHamClubs/>
 
@@ -25,7 +26,7 @@ The BARC site also has about 125 suggested 2027 meeting-program topics (includin
 notes/aarc/ideas/*.md      AARC ideas (one markdown file each)  ← edit these
 notes/aarc/summary.qmd     AARC executive summary              ← edit
 notes/aarc/club.qmd        AARC club profile                    ← edit
-notes/barc/...             same for BARC, plus programs-2027.qmd
+notes/barc/...             same for BARC, plus programs-2027.qmd and grant-ardc-camp-cedars.qmd (draft ARDC proposal)
 shared/cooperation.qmd     AARC/BARC comparison & cooperation (used by both sites)
 tools/gen_site.py          generates each Quarto website project from the notes
 AARCwebReport/             generated Quarto website project (AARC)

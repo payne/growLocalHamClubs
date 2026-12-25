@@ -10,6 +10,10 @@ format: html
 
 It includes the executive summary, club profile, every idea, the cost summary, AARC/BARC cooperation, and sources, with a table of contents.
 
+## Draft ARDC grant proposal
+
+[<i class='bi bi-file-earmark-pdf'></i> Camp Cedars shared radio station: draft proposal (PDF)](grant-camp-cedars.pdf){.btn .btn-outline-primary} · [Read on the web](grant-camp-cedars.qmd)
+
 ## Individual ideas
 
 | # | Idea | Download |

@@ -32,6 +32,8 @@ website:
         href: cooperation.qmd
       - text: 2027 Programs
         href: programs.qmd
+      - text: Grant Draft
+        href: grant-camp-cedars.qmd
       - text: Downloads
         href: downloads.qmd
     right:
@@ -73,6 +75,7 @@ website:
           - costs.qmd
           - cooperation.qmd
           - programs.qmd
+          - grant-camp-cedars.qmd
       - section: Reference
         contents:
           - downloads.qmd

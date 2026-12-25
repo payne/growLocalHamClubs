@@ -1,5 +1,5 @@
 | # | Idea | Estimated cost |
-|---:|----------------------------------------------------------------------|-------------------------------------|
+|---------:|------------------------------------------------------------------|-----------------------------------|
 | 1 | [Finish the Website Move: One Current, Mobile-Friendly Front Door](ideas/01-modernize-website.qmd) | $0–$50 / year |
 | 2 | [Recruit at Offutt AFB: Young, Technical, and Next Door](ideas/02-offutt-outreach.qmd) | $0–$200 / year |
 | 3 | [Bellevue Public Schools, Bellevue University, and the Omaha STEM Ecosystem](ideas/03-schools-bellevue-university.qmd) | $0–$2,000 (grant-fundable) |

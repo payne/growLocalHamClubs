@@ -1,4 +1,4 @@
-82 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
+110 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
 
 ::: {.callout-note title="How much to trust these"}
 ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sources. Forums, podcasts and opinion pieces are anecdotal. No controlled studies were found on what makes clubs grow younger or more active.
@@ -15,10 +15,21 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 **ardc.net**
 
+- [WB6BSA at Camp Balboa](https://ardc.net/?p=4911)
+- [Radio Scouting International](https://ardc.net/?p=6404)
+- [Thanet's remote education station](https://www.ardc.net/?p=10796)
 - [ARDC at Hamvention 2026](https://www.ardc.net/?p=11414)
+- [North Middle School HF Station](https://www.ardc.net/?p=6411)
+- [Upgrading ICOM 735 for Scout Programs](https://www.ardc.net/?p=9691)
 - [ARDC](https://www.ardc.net/?p=9726)
+- [Amateur Radio Digital Communications (ARDC)](https://www.ardc.net/apply/)
+- [ARDC: Grant Application Instructions](https://www.ardc.net/apply/grant-application-instructions/)
 - [ARDC grants](https://www.ardc.net/apply/grants/)
+- [Gator ARC remote station](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/)
+- [Amateur Radio in Boy Scouts](https://www.ardc.net/apply/grants/2022-grants/grant-amateur-radio-in-boy-scouts/)
+- [K2BSA Operations, 2023 National Jamboree](https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/)
 - [ARYO youth outreach grant](https://www.ardc.net/apply/grants/2024-grants/grant-aryo-amateur-radio-youth-outreach/)
+- [Mataguay Scout Ranch](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/)
 
 **ariss.org**
 
@@ -29,6 +40,7 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [ARRL Learning Network](https://www.arrl.org/ARRL-Learning-Network)
 - [ARRL club listing: Bellevue ARC](https://www.arrl.org/Groups/view/bellevue-arc)
+- [ARRL: Amateur Radio and Scouting](https://www.arrl.org/amateur-radio-and-scouting)
 - [ARRL Expo / National Convention](https://www.arrl.org/arrl-expo)
 - [ARRL Club Grant Program](https://www.arrl.org/club-grant-program)
 - [ARRL Club News, Oct 2025](https://www.arrl.org/clubletterissue?issue=2025-10-21)
@@ -70,6 +82,14 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [The Random Wire](https://buttondown.com/randomwire/archive/connecting-remote-amateur-radio-club-members/)
 
+**campcedars.org**
+
+- [Camp Cedars](https://campcedars.org/)
+
+**cq.sk**
+
+- [cq.sk](https://cq.sk/en/icom-ic-7110-successor-ic-7100-presented-at-ham-fair-2026/)
+
 **cwops.org**
 
 - [CWops](https://cwops.org/)
@@ -82,13 +102,32 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [YARC Discord](https://discord.com/servers/young-amateurs-radio-club-675545015375888393)
 
+**docs.ishareradio.com**
+
+- [iShareRadio docs](https://docs.ishareradio.com/site-index/mqtt-saas/client-examples/mqtt-saas/rest-api/radio-controller-hub/indepth/club/getting-started/sdrs/flex/overview.html)
+
+**dxengineering.com**
+
+- [DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)
+
+**dxzone.com**
+
+- [DXZone listing](https://www.dxzone.com/dx37386/ishareradio-remote-sdr-sharing-platform.html)
+
+**ecfr.gov**
+
+- [47 CFR 97.109](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.109)
+- [47 CFR 97.115](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.115)
+
 **ema.arrl.org**
 
 - [N8HM AMSAT talk to Barnstable ARC (online)](https://ema.arrl.org/2021/04)
+- [ARRL Eastern Massachusetts](https://ema.arrl.org/?p=28212)
 
 **en.wikipedia.org**
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Amateur_radio_operator)
+- [Mid-America Council](https://en.wikipedia.org/wiki/Mid-America_Council)
 - [Wikipedia: POTA](https://en.wikipedia.org/wiki/Parks_on_the_Air)
 
 **essexham.co.uk**
@@ -100,8 +139,13 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 - [IEEE MOVE Radio Club: K3LR](https://events.vtools.ieee.org/event/register/443306)
 - [online SDR receivers](https://events.vtools.ieee.org/m/489554)
 
+**explore.ishareradio.com**
+
+- [iShareRadio](https://explore.ishareradio.com/)
+
 **groups.google.com**
 
+- [dealer post](https://groups.google.com/a/hamclub.org/g/tarc/c/EaBiszt0k0w)
 - [UPenn](https://groups.google.com/a/seas.upenn.edu/g/wireless/c/Y0bnd-HaGRI)
 
 **hamsci.org**
@@ -113,6 +157,11 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 **hamvention.org**
 
 - [Hamvention 2026 forums (PDF)](https://hamvention.org/wp-content/uploads/2026/04/HVF_2026_Combined.pdf)
+
+**icomamerica.com**
+
+- [Icom America](https://www.icomamerica.com/lineup/products/IC-7300mk2/)
+- [Icom: RS-BA1 Version 2](https://www.icomamerica.com/lineup/products/RS-BA1_v2/)
 
 **k2bsa.net**
 
@@ -141,6 +190,7 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 **nediv.arrl.org**
 
 - [NE Division: How Clubs Can Help](https://nediv.arrl.org/2023/12/17/mentoring-how-clubs-can-help/)
+- [ARRL New England Division](https://nediv.arrl.org/?p=6248)
 - [ARRL NE Division](https://nediv.arrl.org/mentoring-and-new-ham-development/)
 
 **news.bellevue.edu**
@@ -211,6 +261,14 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [NWS Omaha/Valley](https://www.weather.gov/oax/)
 
+**wfview.org**
+
+- [wfview](https://wfview.org/)
+
 **winlink.org**
 
 - [Winlink](https://winlink.org/)
+
+**zeroretries.org**
+
+- [Zero Retries 0248](https://www.zeroretries.org/p/zero-retries-0248)

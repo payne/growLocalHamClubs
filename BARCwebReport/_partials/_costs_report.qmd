@@ -1,5 +1,5 @@
 | # | Idea | Estimated cost |
-|---:|----------------------------------------------------------------------|-------------------------------------|
+|---------:|------------------------------------------------------------------|-----------------------------------|
 | 1 | Finish the Website Move: One Current, Mobile-Friendly Front Door | $0–$50 / year |
 | 2 | Recruit at Offutt AFB: Young, Technical, and Next Door | $0–$200 / year |
 | 3 | Bellevue Public Schools, Bellevue University, and the Omaha STEM Ecosystem | $0–$2,000 (grant-fundable) |

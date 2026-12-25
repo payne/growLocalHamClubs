@@ -10,6 +10,7 @@ format: html
 [<i class='bi bi-file-earmark-pdf'></i> Download full PDF](BARC-report.pdf){.btn .btn-outline-primary}
 [<i class='bi bi-people'></i> AARC + BARC cooperation](cooperation.qmd){.btn .btn-outline-secondary}
 [<i class='bi bi-calendar-event'></i> 2027 program ideas](programs.qmd){.btn .btn-outline-secondary}
+[<i class='bi bi-broadcast-pin'></i> Draft ARDC grant: Camp Cedars](grant-camp-cedars.qmd){.btn .btn-outline-secondary}
 :::
 
 {{< include _partials/_summary.qmd >}}

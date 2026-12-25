@@ -83,7 +83,7 @@ def widen_tables(text: str) -> str:
             continue
         seps = [x.strip() for x in ln.strip().strip("|").split("|")]
         n = len(seps)
-        widths = [3] * n
+        widths = [10] * n  # floor keeps short columns (e.g. "4. Launch") from wrapping
         j = idx - 1
         rows = [lines[j]]
         k = idx + 1
@@ -171,6 +171,10 @@ def main(key):
     has_programs = prog_src.exists()
     if has_programs:
         (parts / "_programs.qmd").write_text(widen_tables(prog_src.read_text()))
+    grant_src = ROOT / "notes" / key / "grant-ardc-camp-cedars.qmd"
+    has_grant = grant_src.exists()
+    if has_grant:
+        (parts / "_grant.qmd").write_text(widen_tables(grant_src.read_text()))
 
     ideas = sorted((parse_idea(p) for p in (ROOT / "notes" / key / "ideas").glob("*.md")),
                    key=lambda i: i["num"])
@@ -241,7 +245,8 @@ def main(key):
     # --- sources -------------------------------------------------------------
     texts = [i["body"] for i in ideas] + [
         (parts / n).read_text() for n in ("_summary.qmd", "_club.qmd", "_cooperation.qmd")
-    ] + ([(parts / "_programs.qmd").read_text()] if has_programs else [])
+    ] + ([(parts / "_programs.qmd").read_text()] if has_programs else []) \
+      + ([(parts / "_grant.qmd").read_text()] if has_grant else [])
     urls = url_list(texts)
     by_host = {}
     for url, label in urls.items():
@@ -276,6 +281,7 @@ def main(key):
         f"[<i class='bi bi-file-earmark-pdf'></i> Download full PDF]({c['short']}-report.pdf){{.btn .btn-outline-primary}}\n"
         f"[<i class='bi bi-people'></i> AARC + BARC cooperation](cooperation.qmd){{.btn .btn-outline-secondary}}\n"
         + (f"[<i class='bi bi-calendar-event'></i> 2027 program ideas](programs.qmd){{.btn .btn-outline-secondary}}\n" if has_programs else "")
+        + (f"[<i class='bi bi-broadcast-pin'></i> Draft ARDC grant: Camp Cedars](grant-camp-cedars.qmd){{.btn .btn-outline-secondary}}\n" if has_grant else "")
         + ":::\n\n"
         "{{< include _partials/_summary.qmd >}}\n\n"
         "## Ideas at a glance\n\n"
@@ -300,6 +306,25 @@ def main(key):
         )
     elif prog_page.exists():
         prog_page.unlink()
+    grant_page = site / "grant-camp-cedars.qmd"
+    if has_grant:
+        grant_page.write_text(
+            "---\n"
+            "title: \"Draft ARDC Grant Proposal: Camp Cedars Shared Radio Station\"\n"
+            "subtitle: \"Learn in person at camp, keep operating from home: an Icom IC-7300MK2 and IC-7110 remote station for Scouts, their families and the region\"\n"
+            "description: \"A draft grant proposal to ARDC for a remotely operable amateur station in Camp Cedars' new building, with ARDC precedents, a budget, and ways to strengthen it.\"\n"
+            f"date: {DATE}\n"
+            f"author: \"Prepared for the {c['name']} ({c['call']}) and the Mid-America Council: working draft\"\n"
+            "format:\n  html: default\n"
+            + typst_format_yaml(c, 2, toc=True, toc_depth=2)
+            + "---\n\n"
+            '::: {.content-visible when-format="html"}\n'
+            "[<i class='bi bi-file-earmark-pdf'></i> Download this proposal as PDF](grant-camp-cedars.pdf){.btn .btn-primary .btn-sm .mb-3}\n"
+            ":::\n\n"
+            "{{< include _partials/_grant.qmd >}}\n"
+        )
+    elif grant_page.exists():
+        grant_page.unlink()
     (site / "costs.qmd").write_text(
         "---\ntitle: \"Cost Summary\"\ndescription: \"Estimated first-year cost of every idea.\"\nformat: html\n---\n\n"
         "{{< include _partials/_costs.qmd >}}\n"
@@ -316,7 +341,10 @@ def main(key):
         "## Full report\n\n"
         f"[<i class='bi bi-file-earmark-pdf'></i> {c['short']} full report (PDF)]({c['short']}-report.pdf){{.btn .btn-primary .btn-lg}}\n\n"
         "It includes the executive summary, club profile, every idea, the cost summary, AARC/BARC cooperation, and sources, with a table of contents.\n\n"
-        "## Individual ideas\n\n"
+        + ("## Draft ARDC grant proposal\n\n"
+           "[<i class='bi bi-file-earmark-pdf'></i> Camp Cedars shared radio station: draft proposal (PDF)](grant-camp-cedars.pdf){.btn .btn-outline-primary}"
+           " · [Read on the web](grant-camp-cedars.qmd)\n\n" if has_grant else "")
+        + "## Individual ideas\n\n"
         "| # | Idea | Download |\n|---:|---|---|\n" + idea_rows + "\n\n"
         "## Source files\n\n"
         f"The markdown notes, Quarto sources and the session log are on [GitHub]({REPO_URL}).\n"
@@ -384,6 +412,9 @@ def main(key):
     idea_side = "".join(f"          - ideas/{i['slug']}.qmd\n" for i in ideas).rstrip("\n")
     prog_nav = "      - text: 2027 Programs\n        href: programs.qmd\n" if has_programs else ""
     prog_side = "          - programs.qmd\n" if has_programs else ""
+    if has_grant:
+        prog_nav += "      - text: Grant Draft\n        href: grant-camp-cedars.qmd\n"
+        prog_side += "          - grant-camp-cedars.qmd\n"
     (site / "_quarto.yml").write_text(f"""project:
   type: website
   output-dir: _site

@@ -1,0 +1,33 @@
+---
+title: "Draft ARDC Grant Proposal: Camp Cedars Shared Radio Station"
+subtitle: "Learn in person at camp, keep operating from home: an Icom IC-7300MK2 and IC-7110 remote station for Scouts, their families and the region"
+description: "A draft grant proposal to ARDC for a remotely operable amateur station in Camp Cedars' new building, with ARDC precedents, a budget, and ways to strengthen it."
+date: 2026-12-24
+author: "Prepared for the Bellevue Amateur Radio Club (W0WYV) and the Mid-America Council: working draft"
+format:
+  html: default
+  typst:
+    papersize: us-letter
+    toc: true
+    toc-depth: 2
+    margin:
+      left: 0.95in
+      right: 0.8in
+      y: 0.8in
+    fontsize: 10.5pt
+    include-in-header:
+      text: |
+        #set page(background: {
+          place(left + top, rect(width: 0.42in, height: 100%, fill: rgb("#7a1f2b")))
+          place(left + top, dx: 0.42in, rect(width: 0.05in, height: 100%, fill: rgb("#2f7d6d")))
+          place(left + horizon, dx: 0.12in, rotate(-90deg, reflow: true, text(fill: white, size: 8.5pt, tracking: 1.5pt, weight: "bold")[BARC · W0WYV · GROWING ACTIVE & YOUNGER MEMBERSHIP]))
+        })
+        #show heading: set text(fill: rgb("#7a1f2b"))
+        #show link: set text(fill: rgb("#7a1f2b"))
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download this proposal as PDF](grant-camp-cedars.pdf){.btn .btn-primary .btn-sm .mb-3}
+:::
+
+{{< include _partials/_grant.qmd >}}

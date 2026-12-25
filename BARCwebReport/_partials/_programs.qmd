@@ -1,7 +1,7 @@
 BARC meets 11 times in 2027 (3rd Thursday, no December meeting). As of 2026-12-24, three programs are on the [BARC calendar](https://bellevuearc.net/calendar/), and a fourth is planned:
 
 | Date | Program | Status |
-|-----|-----------------------------------------------------|-----------------------------------------------------|
+|-------|---------------------------------------------------|---------------------------------------------------|
 | Jan 21 | Using Claude to inventory and program mesh and ham radios without vendor CPS (James W8ING) | Booked |
 | Feb 18 | *open* | |
 | Mar 18 | "What's going on with the League" (Todd KK0DX, ARRL Midwest Division Vice Director-elect) | Booked |
@@ -220,7 +220,7 @@ Two ways to still get a live ARRL voice:
 This mixes technical depth with newcomer appeal and lines up with the ham-radio calendar.
 
 | Date | Suggested program | Why then |
-|------|----------------------------------------------------|----------------------------------------------------|
+|-------|---------------------------------------------------|---------------------------------------------------|
 | Feb 18 | **Digital-voice panel: DMR, D-STAR, Fusion, P25, M17** | Indoor winter month. Builds on January's radio-programming talk. |
 | May 20 | **Field Day planning + build an EFHW** (topics 24, 45) | Field Day is June 26–27, 2027 |
 | Jun 17 | **POTA activation how-to** (37), with Kids Day the weekend after (June 19) | Summer park season; youth hook |
