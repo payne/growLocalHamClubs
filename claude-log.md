@@ -239,3 +239,41 @@ Mid-task follow-up:
 - Links added in `site-index/index.html` and `README.md`.
 - Unknowns are kept as **[bracketed]** placeholders: BARC's 501(c)(3) status, merit badge counts, bandwidth, tower availability, callsign.
 - Rebuilt with no warnings. The grant PDF is 11 pages, and the BARC site now cites 110 sources.
+
+# Part 5: ARDC proposal in the required format
+
+## User request (verbatim)
+> Additionally create a document official-ardc-grant-proposal-in-required-format
+
+## Research
+- curl read ARDC's Grant Application Instructions page and its 2022 instructions PDF. Key points:
+  - the review criteria
+  - the budget categories: Personnel, Supplies and equipment, Travel, Marketing, Other, Indirect/contingency (up to 20%), and Other funds available
+  - spreadsheets are preferred for the budget
+  - letters of support are encouraged
+  - "If you choose to use AI when writing your proposal be sure to thoroughly edit for clarity, brevity, and accuracy"
+- The actual form at grants.ardc.net requires a login. The exact question wording came from two successful applications that ARDC posts on that page: Voice of Idaho ARC "Valley Linking Project" and USU GAS Team. The questions are:
+  - Who is your organization, and what is its mission?
+  - Why do you want to do this project?
+  - What is your project plan?
+  - Describe your outreach plan.
+  - How does your project align with ARDC's mission and granting goals?
+  - Who will carry out your project?
+  - How does your project fulfill ARDC's open access goal?
+  - Supporting information
+- WebSearch, two figures:
+  - IRS 2026 business mileage rate is 72.5¢ (IR-2025-128). Two pages mention a later 76¢ rate that couldn't be confirmed, so 72.5¢ was used.
+  - Independent Sector 2026 value of volunteer time is $36.14/hour.
+
+## Changes
+- New `notes/barc/official-ardc-grant-proposal-in-required-format.qmd`:
+  - a preparer's note to delete before submitting
+  - an application summary table
+  - one section per ARDC form question, containing a plan and milestones, equipment, remote-access and operating rules, risks, metrics, outreach, alignment, team, and open access
+  - supporting information, an ARDC-category budget, in-kind contributions, an attachments checklist, and 21 references
+  - request total: **$12,177**, including shipping/tax, travel, marketing and 10% contingency
+- New `notes/barc/ardc-camp-cedars-budget.csv`, the budget spreadsheet, copied into the BARC site.
+- `tools/gen_site.py`: new page with an HTML and Typst PDF (`official-ardc-grant-proposal-in-required-format.pdf`) and CSV/PDF/draft buttons. The navbar "Grant" item is now a menu with two entries. Sidebar, home and downloads links added.
+- Dollar signs in both grant sources are now escaped (`\$`). An unescaped pair had been read as math by Pandoc and garbled a Typst table.
+- The working draft's budget now has a callout pointing to the final $12,177 figure. Landing page and README links added.
+- Rebuilt with no warnings: the PDF is 9 pages, and the BARC site cites 115 sources.

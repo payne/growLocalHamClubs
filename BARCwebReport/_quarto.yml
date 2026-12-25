@@ -32,8 +32,12 @@ website:
         href: cooperation.qmd
       - text: 2027 Programs
         href: programs.qmd
-      - text: Grant Draft
-        href: grant-camp-cedars.qmd
+      - text: Grant
+        menu:
+          - text: Working draft and strategy
+            href: grant-camp-cedars.qmd
+          - text: Proposal in ARDC format
+            href: official-ardc-grant-proposal-in-required-format.qmd
       - text: Downloads
         href: downloads.qmd
     right:
@@ -76,6 +80,7 @@ website:
           - cooperation.qmd
           - programs.qmd
           - grant-camp-cedars.qmd
+          - official-ardc-grant-proposal-in-required-format.qmd
       - section: Reference
         contents:
           - downloads.qmd

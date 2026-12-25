@@ -7,6 +7,7 @@ How two neighboring Nebraska amateur radio clubs can attract more **active** mem
 | **Ak-Sar-Ben ARC** (K0USA), Omaha | <https://payne.github.io/growLocalHamClubs/AARCwebReport/> | [AARC-report.pdf](https://payne.github.io/growLocalHamClubs/AARCwebReport/AARC-report.pdf) |
 | **Bellevue ARC** (W0WYV), Bellevue | <https://payne.github.io/growLocalHamClubs/BARCwebReport/> | [BARC-report.pdf](https://payne.github.io/growLocalHamClubs/BARCwebReport/BARC-report.pdf) |
 | BARC draft ARDC grant: Camp Cedars station | <https://payne.github.io/growLocalHamClubs/BARCwebReport/grant-camp-cedars.html> | [grant-camp-cedars.pdf](https://payne.github.io/growLocalHamClubs/BARCwebReport/grant-camp-cedars.pdf) |
+| BARC ARDC proposal in required format | <https://payne.github.io/growLocalHamClubs/BARCwebReport/official-ardc-grant-proposal-in-required-format.html> | [PDF](https://payne.github.io/growLocalHamClubs/BARCwebReport/official-ardc-grant-proposal-in-required-format.pdf) · [budget CSV](https://payne.github.io/growLocalHamClubs/BARCwebReport/ardc-camp-cedars-budget.csv) |
 
 Landing page: <https://payne.github.io/growLocalHamClubs/>
 

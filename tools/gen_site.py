@@ -175,6 +175,13 @@ def main(key):
     has_grant = grant_src.exists()
     if has_grant:
         (parts / "_grant.qmd").write_text(widen_tables(grant_src.read_text()))
+    official_src = ROOT / "notes" / key / "official-ardc-grant-proposal-in-required-format.qmd"
+    has_official = official_src.exists()
+    if has_official:
+        (parts / "_official.qmd").write_text(widen_tables(official_src.read_text()))
+        budget_csv = ROOT / "notes" / key / "ardc-camp-cedars-budget.csv"
+        if budget_csv.exists():
+            shutil.copy(budget_csv, site / budget_csv.name)
 
     ideas = sorted((parse_idea(p) for p in (ROOT / "notes" / key / "ideas").glob("*.md")),
                    key=lambda i: i["num"])
@@ -246,7 +253,8 @@ def main(key):
     texts = [i["body"] for i in ideas] + [
         (parts / n).read_text() for n in ("_summary.qmd", "_club.qmd", "_cooperation.qmd")
     ] + ([(parts / "_programs.qmd").read_text()] if has_programs else []) \
-      + ([(parts / "_grant.qmd").read_text()] if has_grant else [])
+      + ([(parts / "_grant.qmd").read_text()] if has_grant else []) \
+      + ([(parts / "_official.qmd").read_text()] if has_official else [])
     urls = url_list(texts)
     by_host = {}
     for url, label in urls.items():
@@ -282,6 +290,7 @@ def main(key):
         f"[<i class='bi bi-people'></i> AARC + BARC cooperation](cooperation.qmd){{.btn .btn-outline-secondary}}\n"
         + (f"[<i class='bi bi-calendar-event'></i> 2027 program ideas](programs.qmd){{.btn .btn-outline-secondary}}\n" if has_programs else "")
         + (f"[<i class='bi bi-broadcast-pin'></i> Draft ARDC grant: Camp Cedars](grant-camp-cedars.qmd){{.btn .btn-outline-secondary}}\n" if has_grant else "")
+        + (f"[<i class='bi bi-file-earmark-text'></i> ARDC proposal (required format)](official-ardc-grant-proposal-in-required-format.qmd){{.btn .btn-outline-secondary}}\n" if has_official else "")
         + ":::\n\n"
         "{{< include _partials/_summary.qmd >}}\n\n"
         "## Ideas at a glance\n\n"
@@ -325,6 +334,28 @@ def main(key):
         )
     elif grant_page.exists():
         grant_page.unlink()
+    off_page = site / "official-ardc-grant-proposal-in-required-format.qmd"
+    if has_official:
+        off_page.write_text(
+            "---\n"
+            "title: \"ARDC Grant Proposal: Camp Cedars Shared Radio Station\"\n"
+            "subtitle: \"In ARDC's application format: learn at camp, keep operating from home\"\n"
+            "description: \"The Camp Cedars proposal arranged under ARDC's application questions, with budget spreadsheet and letters-of-support list, ready to fill in and submit.\"\n"
+            f"date: {DATE}\n"
+            "author: \"Mid-America Council, Scouting America, with the Bellevue Amateur Radio Club (W0WYV) [submission draft]\"\n"
+            "resources:\n  - ardc-camp-cedars-budget.csv\n"
+            "format:\n  html: default\n"
+            + typst_format_yaml(c, 2, toc=True, toc_depth=2)
+            + "---\n\n"
+            '::: {.content-visible when-format="html"}\n'
+            "[<i class='bi bi-file-earmark-pdf'></i> Download as PDF](official-ardc-grant-proposal-in-required-format.pdf){.btn .btn-primary .btn-sm .mb-3}\n"
+            "[<i class='bi bi-filetype-csv'></i> Budget spreadsheet (CSV)](ardc-camp-cedars-budget.csv){.btn .btn-outline-primary .btn-sm .mb-3}\n"
+            "[<i class='bi bi-journal-text'></i> Working draft with strategy notes](grant-camp-cedars.qmd){.btn .btn-outline-secondary .btn-sm .mb-3}\n"
+            ":::\n\n"
+            "{{< include _partials/_official.qmd >}}\n"
+        )
+    elif off_page.exists():
+        off_page.unlink()
     (site / "costs.qmd").write_text(
         "---\ntitle: \"Cost Summary\"\ndescription: \"Estimated first-year cost of every idea.\"\nformat: html\n---\n\n"
         "{{< include _partials/_costs.qmd >}}\n"
@@ -344,6 +375,9 @@ def main(key):
         + ("## Draft ARDC grant proposal\n\n"
            "[<i class='bi bi-file-earmark-pdf'></i> Camp Cedars shared radio station: draft proposal (PDF)](grant-camp-cedars.pdf){.btn .btn-outline-primary}"
            " · [Read on the web](grant-camp-cedars.qmd)\n\n" if has_grant else "")
+        + ("[<i class='bi bi-file-earmark-pdf'></i> ARDC proposal in required format (PDF)](official-ardc-grant-proposal-in-required-format.pdf){.btn .btn-outline-primary}"
+           " · [Budget spreadsheet (CSV)](ardc-camp-cedars-budget.csv)"
+           " · [Read on the web](official-ardc-grant-proposal-in-required-format.qmd)\n\n" if has_official else "")
         + "## Individual ideas\n\n"
         "| # | Idea | Download |\n|---:|---|---|\n" + idea_rows + "\n\n"
         "## Source files\n\n"
@@ -415,6 +449,11 @@ def main(key):
     if has_grant:
         prog_nav += "      - text: Grant Draft\n        href: grant-camp-cedars.qmd\n"
         prog_side += "          - grant-camp-cedars.qmd\n"
+    if has_official:
+        prog_nav = prog_nav.replace("      - text: Grant Draft\n        href: grant-camp-cedars.qmd\n",
+            "      - text: Grant\n        menu:\n          - text: Working draft and strategy\n            href: grant-camp-cedars.qmd\n"
+            "          - text: Proposal in ARDC format\n            href: official-ardc-grant-proposal-in-required-format.qmd\n")
+        prog_side += "          - official-ardc-grant-proposal-in-required-format.qmd\n"
     (site / "_quarto.yml").write_text(f"""project:
   type: website
   output-dir: _site

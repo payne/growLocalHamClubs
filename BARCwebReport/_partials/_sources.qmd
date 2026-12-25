@@ -1,4 +1,4 @@
-110 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
+115 distinct sources are cited in this report, grouped by website. Pages were read or found through web search on 2026-12-24.
 
 ::: {.callout-note title="How much to trust these"}
 ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sources. Forums, podcasts and opinion pieces are anecdotal. No controlled studies were found on what makes clubs grow younger or more active.
@@ -30,6 +30,8 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 - [K2BSA Operations, 2023 National Jamboree](https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/)
 - [ARYO youth outreach grant](https://www.ardc.net/apply/grants/2024-grants/grant-aryo-amateur-radio-youth-outreach/)
 - [Mataguay Scout Ranch](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/)
+- [USU GAS Team](https://www.ardc.net/wp-content/uploads/USU_GAS_Team_Application_April_2024.pdf)
+- [Voice of Idaho ARC](https://www.ardc.net/wp-content/uploads/voice-of-idaho-amateur-radio-club-grant-proposal.pdf)
 
 **ariss.org**
 
@@ -143,6 +145,10 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [iShareRadio](https://explore.ishareradio.com/)
 
+**grants.ardc.net**
+
+- [grants.ardc.net](https://grants.ardc.net/)
+
 **groups.google.com**
 
 - [dealer post](https://groups.google.com/a/hamclub.org/g/tarc/c/EaBiszt0k0w)
@@ -162,6 +168,14 @@ ARRL, ARDC, ARISS, Scouting America and the clubs' own websites are primary sour
 
 - [Icom America](https://www.icomamerica.com/lineup/products/IC-7300mk2/)
 - [Icom: RS-BA1 Version 2](https://www.icomamerica.com/lineup/products/RS-BA1_v2/)
+
+**independentsector.org**
+
+- [Independent Sector](https://independentsector.org/research/value-of-volunteer-time/)
+
+**irs.gov**
+
+- [IRS](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents)
 
 **k2bsa.net**
 

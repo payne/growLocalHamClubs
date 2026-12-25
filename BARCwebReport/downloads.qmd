@@ -14,6 +14,8 @@ It includes the executive summary, club profile, every idea, the cost summary, A
 
 [<i class='bi bi-file-earmark-pdf'></i> Camp Cedars shared radio station: draft proposal (PDF)](grant-camp-cedars.pdf){.btn .btn-outline-primary} · [Read on the web](grant-camp-cedars.qmd)
 
+[<i class='bi bi-file-earmark-pdf'></i> ARDC proposal in required format (PDF)](official-ardc-grant-proposal-in-required-format.pdf){.btn .btn-outline-primary} · [Budget spreadsheet (CSV)](ardc-camp-cedars-budget.csv) · [Read on the web](official-ardc-grant-proposal-in-required-format.qmd)
+
 ## Individual ideas
 
 | # | Idea | Download |

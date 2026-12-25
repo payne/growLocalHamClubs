@@ -1,0 +1,27 @@
+Category,Item,Qty,Unit cost (USD),Total (USD),Notes / source
+Supplies and equipment,Icom IC-7300MK2 HF/6m transceiver,1,1500,1500,"Launch price about $1,499.95"
+Supplies and equipment,Icom IC-7110 HF/VHF/UHF D-STAR transceiver,1,1900,1900,"DX Engineering $1,899.99; est. ship 2027-02-04"
+Supplies and equipment,Icom RS-BA1 Version 2 remote software,1,100,100,$0 if open-source wfview is used
+Supplies and equipment,30 A regulated power supply,2,160,320,
+Supplies and equipment,UPS (1500 VA) and surge protection,1,300,300,
+Supplies and equipment,Network-controlled power switch,1,150,150,Remote power on/off
+Supplies and equipment,Router/firewall with VPN,1,250,250,No direct Internet exposure
+Supplies and equipment,"Station mini-PC, monitor, keyboard",1,750,750,"Logging, digital modes, IC-7110 remote server if needed"
+Supplies and equipment,Classroom display,1,350,350,Merit badge class
+Supplies and equipment,Headset with boom microphone,2,125,250,
+Supplies and equipment,HF antenna (multiband wire or vertical) and mast hardware,1,700,700,
+Supplies and equipment,Remote automatic antenna tuner,1,400,400,IC-7110 has no built-in tuner
+Supplies and equipment,VHF/UHF dual-band base antenna and mount,1,200,200,
+Supplies and equipment,Low-loss coax (about 250 ft) and connectors,1,650,650,
+Supplies and equipment,"Lightning arrestors, single-point ground panel, ground rods",1,750,750,Safety
+Supplies and equipment,Remote antenna switch,1,300,300,Grounds antennas when idle
+Supplies and equipment,Shipping and sales-tax allowance (about 7%),1,620,620,
+Travel,Volunteer mileage: 6 round trips x ~110 mi x $0.725/mi,1,480,480,IRS 2026 business rate
+Marketing,"Flyers, station banner, license-class promotion",1,250,250,
+Other,"Remote-service and reservation fees (3 years, est.)",1,600,600,
+Other,"Printed operating guides, merit badge and license-class materials",1,250,250,
+Subtotal,Direct costs,,,11070,
+Indirect/contingency,10% of direct costs (ARDC cap is 20%),,,1107,
+TOTAL REQUEST,,,,12177,
+In-kind (not requested),BARC volunteer hours: 550 h x $36.14/h,,,19877,Independent Sector 2026 rate
+In-kind (not requested),"Mid-America Council: building, Internet, electricity, insurance (2 yrs)",,,[value],

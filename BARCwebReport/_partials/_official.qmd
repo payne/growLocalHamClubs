@@ -1,0 +1,277 @@
+::: {.callout-note title="Preparer's note: delete this box before submitting"}
+**What this is.** The proposal, laid out in ARDC's required format. The section headings are the questions on ARDC's online application form at [grants.ardc.net](https://grants.ardc.net/), copied word for word from successful applications that ARDC publishes ([Voice of Idaho ARC](https://www.ardc.net/wp-content/uploads/voice-of-idaho-amateur-radio-club-grant-proposal.pdf), [USU GAS Team](https://www.ardc.net/wp-content/uploads/USU_GAS_Team_Application_April_2024.pdf)). Paste each answer into the matching form field, or upload this as a PDF; ARDC accepts either ([ARDC: Grant Application Instructions](https://www.ardc.net/apply/grant-application-instructions/)).
+
+**Before submitting:**
+
+1. Replace every **[bracketed]** item with real names and numbers.
+2. Attach the budget spreadsheet: [ardc-camp-cedars-budget.csv](ardc-camp-cedars-budget.csv).
+3. Attach the letters of support.
+4. Edit the text yourselves. ARDC asks that any proposal written with AI help be "thoroughly edit[ed] for clarity, brevity, and accuracy" ([ARDC](https://www.ardc.net/apply/grant-application-instructions/)).
+
+**Remaining decisions** are listed in the longer [working draft](grant-camp-cedars.qmd):
+
+- **Who applies:** the Council, or BARC if BARC is a 501(c)(3).
+- **Remote software:** iShareRadio currently supports only FlexRadio, so the Icom radios need RS-BA1 or wfview.
+- **IC-7110 availability:** it is expected to ship in February 2027.
+:::
+
+## Application summary
+
+| Field | Entry |
+|------------------------------|--------------------------------------------------------------------------------|
+| **Project title** | Camp Cedars Shared Radio Station: learn at camp, keep operating from home |
+| **Applicant organization** | Mid-America Council, Scouting America, a 501(c)(3) public charity, EIN **[EIN]** **[or: Bellevue Amateur Radio Club, if it is a 501(c)(3)]** |
+| **Project partner** | Bellevue Amateur Radio Club (BARC), club station W0WYV, Bellevue, Nebraska, [bellevuearc.net](https://bellevuearc.net/) |
+| **Project site** | New program building, Camp Cedars, near Cedar Bluffs and Fremont, Nebraska ([campcedars.org](https://campcedars.org/)) |
+| **Grant director** | **[Name, title, Mid-America Council, email, phone]** |
+| **Project director** | **[Name, callsign, BARC, email]** |
+| **Funding category** | Education; support and growth of amateur radio |
+| **Amount requested** | **\$12,177** |
+| **Project period** | **[Award date]** to **[award + 24 months]** |
+| **One-sentence summary** | Equip Camp Cedars' new Internet-connected building with a two-radio, remotely operable amateur station. Scouts learn on it at camp, and once licensed they reserve it online and operate it from home with their families. Other area hams can use it when it is free. |
+
+## Who is your organization, and what is its mission?
+
+**Mid-America Council, Scouting America** serves youth in eastern Nebraska, western Iowa and nearby areas ([Mid-America Council](https://en.wikipedia.org/wiki/Mid-America_Council)). It runs **Camp Cedars**, its Scouts BSA summer camp: 350+ acres on the bluffs above the Platte River near Fremont, Nebraska, with a STEM Center and five weeks of summer camp in 2027 ([Camp Cedars](https://campcedars.org/)). The Council's mission is **[insert the Council's mission statement]**. It is adding a new program building at Camp Cedars with a reliable, high-speed Internet connection.
+
+**The Bellevue Amateur Radio Club (BARC, W0WYV)** is an ARRL-affiliated club **[confirm]** in Bellevue, Nebraska, next to Offutt Air Force Base ([bellevuearc.net](https://bellevuearc.net/)). Its purpose is to promote amateur radio through training, public service and fellowship **[use BARC's bylaws wording]**. For **[N] years**, BARC volunteers have taught the **Radio merit badge** at Camp Cedars, to about **[N] Scouts a year**. BARC will lead the technical work and the teaching for this project.
+
+## Why do you want to do this project?
+
+**The problem.** Every summer, BARC counselors introduce Scouts to amateur radio at Camp Cedars. Then camp ends, and the Scouts go home to households with no radio, no antenna and often no room for one. The spark fades. Camp has never had a permanent station: there was no secure building with power and Internet to house one.
+
+**What will change.** The Council's new building removes that obstacle. We will install two modern transceivers, safe antennas and remote-control equipment:
+
+- **At camp:** Scouts operate in person while earning the Radio merit badge, during Jamboree on the Air (JOTA) and at family weekends.
+- **At home:** Scouts who pass the Technician exam can **reserve the same station online and operate it from home**. Their parents and siblings join them on the air under the licensed Scout's supervision.
+- **For the region:** other licensed amateurs, especially new hams and those who cannot put up antennas, can reserve open time.
+
+**Why these funds are needed.** Neither BARC's dues nor the Council's camp budget can cover about \$12,000 of radio and remote-control equipment. The Council is contributing the building, Internet service, electricity and insurance. BARC is contributing the labor and the teaching (see *Budget: other funds available*).
+
+**Who it affects.**
+
+- **Year 1:** **[N]** Scouts each summer at camp (estimate **[N]**), their families at home, and an estimated **[N]** regional hams.
+- **Year 2:** we expect **[25]** new licensees (Scouts plus family members), and **[400+]** remote operating sessions in total over the first two years.
+
+## What is your project plan?
+
+### Steps and schedule
+
+| When | Milestone | Done when |
+|----------------|---------------------------------------------------------|-------------------------------------|
+| Month 1 | Site survey with camp staff; confirm antenna supports and cable route; order equipment; choose remote-control software | Equipment ordered, written site plan |
+| Months 1–3 | Install antennas, lightning protection and grounding; install radios, power and network; configure remote control and VPN | Both radios work on site and remotely |
+| Months 3–4 | Pilot: BARC members test remote operation and the reservation system; write the operating guide and merit badge lesson plan | 20+ successful test sessions; guide published |
+| Next camp season | Launch: merit badge classes on the station; Technician class and exam session; open reservations for licensed Scouts and families | Station in daily use during camp |
+| October (each year) | Jamboree on the Air from the camp station | JOTA contacts logged |
+| Ongoing | Monthly "family night" remote sessions with a BARC mentor on video; open time for regional hams | Sessions logged |
+| Every 12 months | Annual progress report to ARDC | Report submitted |
+| Month 24 | Final report | Report submitted |
+
+### Equipment
+
+- **Icom IC-7300MK2** (HF and 6 m, 100 W, built-in antenna tuner, LAN port). This is the main HF position. Its built-in network port allows remote operation with no computer at the radio ([Icom America](https://www.icomamerica.com/lineup/products/IC-7300mk2/), [RS-BA1 Version 2](https://www.icomamerica.com/lineup/products/RS-BA1_v2/)).
+- **Icom IC-7110** (HF/50/144/430 MHz, all modes, D-STAR, dual receivers). It covers VHF/UHF, D-STAR and local repeaters, which suit new Technician licensees. It also provides a second HF position, so two groups can operate at once ([cq.sk](https://cq.sk/en/icom-ic-7110-successor-ic-7100-presented-at-ham-fair-2026/)). It is expected to ship in February 2027 ([DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)). If delivery slips, we will start with the IC-7300MK2 alone.
+- **Antennas and safety:** a multiband HF antenna, a remote automatic tuner for the IC-7110, a VHF/UHF base antenna, low-loss coax, lightning arrestors, a single-point ground panel and ground rods.
+- **Remote and power:**
+  - a UPS
+  - network-controlled power switching, so a remote operator can power the station on and off
+  - a router/firewall with VPN, so the station is never exposed directly to the Internet
+  - a station computer for logging, digital modes, and remote serving of the IC-7110 if needed
+
+### Remote access and operating rules
+
+- **Reservations:** licensed users book time slots. We will use [iShareRadio](https://explore.ishareradio.com/) if it supports Icom radios by installation time; it currently supports FlexRadio. Otherwise we will use Icom RS-BA1 or the open-source [wfview](https://wfview.org/), with a shared reservation calendar. Every session is logged with the operator's callsign.
+- **Station license:** the station operates under **[BARC's club callsign W0WYV / a new Camp Cedars club station callsign]**, with **[name, callsign]** as trustee.
+- **Control operators:**
+  - **At camp:** a licensed merit badge counselor is the control operator, and unlicensed Scouts operate under FCC third-party rules ([47 CFR 97.115](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.115)).
+  - **At home:** licensed Scouts operate remotely within their own license privileges ([47 CFR 97.109](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.109)). Family members talk under the Scout's supervision.
+- **Youth protection:**
+  - At camp, all activities follow Scouting America's Youth Protection policies.
+  - At home, youth operate in their own homes, with a parent present.
+  - Family-night video sessions follow the Council's digital safety rules **[Council to confirm wording]**.
+
+### Permissions, safety and risks
+
+| Risk | Mitigation |
+|-----------------------------------------|---------------------------------------------------------------------|
+| Lightning or severe weather | Arrestors and a single-point ground. The station is disconnected from antennas when not in use, and a remote antenna switch grounds the antennas. |
+| Unauthorized remote access | VPN only; individual accounts; session logs; automatic timeout |
+| Equipment theft | Locked building; equipment owned and insured by the Council |
+| IC-7110 delivery delay | Launch with the IC-7300MK2; add the IC-7110 when it ships |
+| Reservation software does not support Icom | Use RS-BA1 or wfview with a calendar (already planned) |
+| Volunteer turnover | A named station manager and backup, plus a youth co-manager. The operating guide is written down and published. |
+
+**Permissions:** the Council has approved the station and antenna placement **[confirm, and attach the camp director's letter]**. No local building permit is expected for wire antennas **[confirm with Saunders County if a mast is used]**.
+
+### How we will know we succeeded
+
+| Measure | Baseline | Year 1 | Year 2 |
+|------------------------------------------------------------------|------------|----------------|----------------|
+| Scouts completing the Radio merit badge at Camp Cedars | **[N]** | **[N + 20%]** | **[N + 30%]** |
+| New Technician licensees: Scouts | **[N]** | **[15]** | **[25]** |
+| New licensees: family members | 0 | **[5]** | **[10]** |
+| Remote sessions by Scouts and families | 0 | **[100]** | **[250]** |
+| Remote sessions by other licensed hams | 0 | **[150]** | **[300]** |
+| Station uptime during camp weeks | n/a | 95% | 95% |
+
+The reservation system and the station log supply these numbers automatically. Licensing numbers come from our exam sessions and the FCC license database.
+
+## Describe your outreach plan.
+
+- **Recruiting Scouts and families:**
+  - every Radio merit badge class ends at the station
+  - a flyer goes home with each Scout, announcing the license class and "operate from home" reservations
+  - Scoutmasters get the same information through Council roundtables and the camp leader's guide
+- **Licensing:**
+  - a Technician class tied to each camp season, plus a volunteer exam session at camp or soon after
+  - every new licensee gets a "first remote contact" session with a BARC mentor
+- **Families:** a monthly family night where licensed Scouts bring parents and siblings onto the air, with a BARC mentor on video.
+- **Volunteers and collaborators:**
+  - BARC members serve as counselors, instructors and station managers
+  - other metro clubs, including the Ak-Sar-Ben Amateur Radio Club (AARC), are invited to mentor and use open time
+  - older licensed Scouts and Venturers serve as youth co-managers
+- **Public events:**
+  - Jamboree on the Air each October
+  - Winter Field Day
+  - station tours for other campers and at Cub family weekends
+- **Sharing results:**
+  - progress posts on bellevuearc.net and in Council newsletters
+  - talks at BARC and AARC meetings and the ARRL Nebraska Section
+  - a public GitHub repository with the full station design (see the open access answer)
+
+## How does your project align with ARDC's mission and granting goals?
+
+ARDC's goals are **learning, experimenting and doing**. It prefers amateur radio projects with a strong outreach component, regular use, use of new bands and modes, and modern technology ([ARDC: Apply for a Grant](https://www.ardc.net/apply/), [ARDC: Grant Application Instructions](https://www.ardc.net/apply/grant-application-instructions/)).
+
+- **Learning:**
+  - Scouts learn radio theory and operating on real equipment while earning the Radio merit badge
+  - license classes turn that interest into licenses
+  - families learn together
+- **Experimenting:**
+  - Scouts and new hams try HF, VHF/UHF, D-STAR and digital modes such as FT8
+  - they learn how remote operation and station networking work
+- **Doing:**
+  - the station is used every week of camp, every October for JOTA, and year-round from home
+  - new hams get on the air right away, even without an antenna of their own
+- **New people:** most Scouts who take the merit badge have never operated a radio. Parents and siblings are a second new audience.
+- **Modern technology:** direct-sampling SDR transceivers, LAN remote control, and online reservations.
+- **Under-served and geographic reach:**
+  - The project serves rural campers and families who cannot afford, or have no room for, an HF station.
+  - It is in the Great Plains, where we found few ARDC Scout grants **[verify in ARDC's grant list]**.
+- **Something special:** a **family station**. A Scout learns at camp, then brings their family onto the air from home, on the same radio.
+
+## Who will carry out your project?
+
+| Person | Role | Relevant skills |
+|---------------------------|------------------------------------|-----------------------------------------------|
+| **[Name, callsign]**, BARC | Project director, station manager | **[License class; years licensed; remote-station or IT experience]** |
+| **[Name, callsign]**, BARC | Backup station manager, antennas and grounding | **[Experience]** |
+| **[Name, callsign]**, BARC | Lead Radio merit badge counselor | Has taught the Radio merit badge at Camp Cedars for **[N]** years |
+| **[Name, callsign]**, BARC | License-class instructor, volunteer examiner liaison | **[ARRL VE / instructor experience]** |
+| **[Name]**, Mid-America Council | Grant director; camp director or program director | Manages camp facilities, staff and youth protection |
+| **[Name, callsign]**, Scout or Venturer | Youth co-manager | Licensed youth operator |
+
+BARC's volunteers have run the merit badge program at Camp Cedars for years. The Council manages the site year-round. Neither organization will hire staff; all project labor is volunteer.
+
+## How does your project fulfill ARDC's open access goal?
+
+- **Open design:** everything is published in a public GitHub repository, free to read and copy:
+  - the station diagram and parts list
+  - the network and remote-control configuration, with secrets removed
+  - the grounding plan
+  - the operating guide and reservation rules
+  - the Radio merit badge lesson plan
+  - written text under a Creative Commons license (CC BY-SA), and any scripts under an OSI-approved open-source license
+- **Open software where possible:** we prefer the open-source wfview for remote control unless another option is clearly better for youth users.
+- **Open use:** any licensed amateur may reserve open time on the station, not only BARC members or Scouts. Scouts and families get priority during camp and family nights.
+- **A model to copy:** any Scout camp with Internet access can copy the station.
+
+## Supporting information
+
+**This builds on proven ARDC-funded work.** It combines two kinds of station ARDC has already funded:
+
+- **Scout camp stations:**
+  - [Mataguay Scout Ranch HF station](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/) (San Diego-Imperial Council, 2026, \$15,048), planned to be "remotely shareable"
+  - [WB6BSA Radio Shack for the Internet Age](https://ardc.net/?p=4911) (Camp Balboa, 2023, \$29,290), with transceivers "operated over the Internet remotely" for the Radio merit badge
+- **Remote stations for youth:**
+  - [Thanet's Remote HF Station for Education and Youth Engagement](https://www.ardc.net/?p=10796) (2025, \$34,169)
+  - [Gator ARC's remote station](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/) (2022, \$12,700)
+
+**What is new here** is booked remote access for Scouts and their families from home, from a camp station they first used in person.
+
+**Sustainability.**
+
+- **Who pays the running costs:** the Council pays for Internet and electricity, and BARC covers the modest reservation-software fee after year 3.
+- **Maintenance:** BARC's station manager and backup inspect the station each spring and fall.
+- **Ownership:** the equipment belongs to the Council and stays at Camp Cedars. A written agreement between the Council and BARC covers access, maintenance and replacement.
+- **Turnover:** the published operating guide means new volunteers can take over.
+
+**Letters of support (attached):**
+
+1. **[Scout Executive / camp director]**, Mid-America Council: site, Internet, insurance and access
+2. **[Name]**, President, Bellevue Amateur Radio Club: volunteer commitment
+3. **[Scoutmasters of Troop ___ and Troop ___]**: Scouts who will attend and use the station
+4. **[A Scout who earned the Radio merit badge, co-signed by a parent]**
+5. **[Ak-Sar-Ben Amateur Radio Club]**: mentoring and regional use
+6. **[ARRL Nebraska Section Manager]**
+7. **[A local school or STEM partner, if any]**
+
+## Budget
+
+**The full itemized budget is in the attached spreadsheet**, [ardc-camp-cedars-budget.csv](ardc-camp-cedars-budget.csv). Equipment prices are current dealer prices, rounded up, with an allowance for shipping and sales tax.
+
+| ARDC budget category | Items | Amount |
+|--------------------------------|------------------------------------------------------------------|-----------:|
+| **Personnel** | None: all labor is volunteer | \$0 |
+| **Supplies and equipment** | IC-7300MK2 (\$1,500); IC-7110 (\$1,900); RS-BA1 V2 software (\$100); 2 × 30 A power supplies (\$320); UPS and surge protection (\$300); network power switch (\$150); router/firewall with VPN (\$250); station mini-PC, monitor and keyboard (\$750); classroom display (\$350); 2 headsets (\$250); HF antenna and mast hardware (\$700); remote automatic tuner (\$400); VHF/UHF base antenna (\$200); coax and connectors, about 250 ft (\$650); lightning arrestors, ground panel and rods (\$750); remote antenna switch (\$300); shipping and sales-tax allowance, about 7% (\$620) | \$9,490 |
+| **Travel** | Volunteer mileage for installation and maintenance: 6 round trips × about 110 miles × \$0.725/mile, the IRS 2026 business rate ([IRS](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents)) | \$480 |
+| **Marketing** | Flyers for every merit badge Scout, a station banner, license-class promotion | \$250 |
+| **Other costs** | Remote-service and reservation fees, 3 years (estimate: \$600); printed operating guides, merit badge and license-class materials (\$250) | \$850 |
+| **Subtotal, direct costs** | | **\$11,070** |
+| **Indirect costs and contingency** | 10% of direct costs, within ARDC's 20% cap ([ARDC](https://www.ardc.net/apply/grant-application-instructions/)) | \$1,107 |
+| **Total request** | | **\$12,177** |
+
+**Other funds available for this project** (in-kind, not requested from ARDC):
+
+| Source | Contribution | Estimated value |
+|--------------------|--------------------------------------------------------------------------|----------------:|
+| Mid-America Council | New building space, Internet service, electricity and insurance for 2 years | **[\$ value]** |
+| Mid-America Council | Antenna supports or mast on camp property **[confirm]** | **[\$ value]** |
+| BARC volunteers | About 550 hours over 2 years: 150 installation and pilot, 200 per year teaching and mentoring. Valued at \$36.14/hour, the Independent Sector 2026 rate ([Independent Sector](https://independentsector.org/research/value-of-volunteer-time/)). | \$19,877 |
+| BARC members | Donated equipment, such as tools, spare coax and connectors **[list]** | **[\$ value]** |
+| Other funders | **[None / pending: list any requests]** | **[\$]** |
+
+If camp property cannot support the HF antenna, a tower would add about **\$1,500–\$4,000**. We would revise the budget before award rather than reduce the station's safety.
+
+## Attachments checklist
+
+- [ ] Budget spreadsheet ([ardc-camp-cedars-budget.csv](ardc-camp-cedars-budget.csv))
+- [ ] Letters of support (listed above)
+- [ ] Site plan or photo of the new building and antenna location
+- [ ] IRS determination letter for the applicant (501(c)(3))
+- [ ] Optional: photos of past Radio merit badge classes at Camp Cedars, with parental consent for any Scouts shown
+
+## References
+
+1. ARDC. "Apply for a Grant." <https://www.ardc.net/apply/>
+2. ARDC. "Grant Application Instructions." <https://www.ardc.net/apply/grant-application-instructions/>
+3. ARDC. Sample successful application: Voice of Idaho ARC, "Valley Linking Project." <https://www.ardc.net/wp-content/uploads/voice-of-idaho-amateur-radio-club-grant-proposal.pdf>
+4. ARDC. Sample successful application: USU GAS Team, "S-band Ground Station." <https://www.ardc.net/wp-content/uploads/USU_GAS_Team_Application_April_2024.pdf>
+5. ARDC. "Grant: Mataguay Scout Ranch HF Radio Tower/Optibeam Implementation." <https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/>
+6. ARDC. "Grant: WB6BSA Radio Shack and Workshop for the Internet Age." <https://ardc.net/?p=4911>
+7. ARDC. "Grant: Remote HF Station for Education and Youth Engagement." <https://www.ardc.net/?p=10796>
+8. ARDC. "Gator Amateur Radio Club's Remote Station Project." <https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/>
+9. Camp Cedars, Mid-America Council. <https://campcedars.org/>
+10. Wikipedia. "Mid-America Council." <https://en.wikipedia.org/wiki/Mid-America_Council>
+11. Icom America. "IC-7300MK2." <https://www.icomamerica.com/lineup/products/IC-7300mk2/>
+12. Icom America. "RS-BA1 Version 2." <https://www.icomamerica.com/lineup/products/RS-BA1_v2/>
+13. cq.sk. "Icom IC-7110, successor to the IC-7100." <https://cq.sk/en/icom-ic-7110-successor-ic-7100-presented-at-ham-fair-2026/>
+14. DX Engineering. "Icom IC-7110." <https://www.dxengineering.com/part/icom/ic-7110/8966973>
+15. iShareRadio. <https://explore.ishareradio.com/>
+16. wfview. <https://wfview.org/>
+17. eCFR. 47 CFR 97.109, "Station control." <https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.109>
+18. eCFR. 47 CFR 97.115, "Third party communications." <https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-B/section-97.115>
+19. IRS. "IRS sets 2026 business standard mileage rate at 72.5 cents per mile." <https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents>
+20. Independent Sector. "Value of Volunteer Time." <https://independentsector.org/research/value-of-volunteer-time/>
+21. Bellevue Amateur Radio Club. <https://bellevuearc.net/>

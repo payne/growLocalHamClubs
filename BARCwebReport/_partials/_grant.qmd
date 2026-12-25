@@ -14,12 +14,12 @@ This is a **working draft**, written on 2026-12-24 to help BARC and the Mid-Amer
 | **Applicant** | Mid-America Council, Scouting America (a 501(c)(3)). BARC is the operating and teaching partner. See [Who should apply](#who-applies). |
 | **Site** | New building at [Camp Cedars](https://campcedars.org/), 350+ acres on the bluffs above the Platte River near Fremont, Nebraska, with a good Internet connection |
 | **Equipment** | Icom IC-7300MK2 (HF/6 m) and Icom IC-7110 (HF/VHF/UHF, D-STAR), antennas, power, networking and remote-control gear |
-| **Request** | **About $10,900**, or up to about $12,500+ if a tower is needed. The [budget](#budget) shows how it builds up. |
+| **Request** | **About \$10,900**, or up to about \$12,500+ if a tower is needed. The [budget](#budget) shows how it builds up. |
 | **Next ARDC deadlines** | January 15, April 1, July 1 and September 1, 2027. Review takes 60–120 days ([ARDC: Apply for a Grant](https://www.ardc.net/apply/)). |
 
 ::: {.callout-important title="Two equipment facts to settle before submitting"}
 1. **iShareRadio supports only FlexRadio SDRs right now.** iShareRadio's own pages say it currently shares only Flex radios. Its documentation also lists two other SDR platforms ([iShareRadio docs](https://docs.ishareradio.com/site-index/mqtt-saas/client-examples/mqtt-saas/rest-api/radio-controller-hub/indepth/club/getting-started/sdrs/flex/overview.html), [DXZone listing](https://www.dxzone.com/dx37386/ishareradio-remote-sdr-sharing-platform.html), [Zero Retries 0248](https://www.zeroretries.org/p/zero-retries-0248)). Neither Icom radio is supported today. The draft below therefore says "iShareRadio **or other reservation software**" and gives working Icom options. See [Remote access](#remote-access).
-2. **The IC-7110 is not shipping yet.** Icom unveiled it in August 2026 as the successor to the IC-7100. DX Engineering is taking reservations at $1,899.99, with an estimated ship date of February 4, 2027 ([cq.sk](https://cq.sk/en/icom-ic-7110-successor-ic-7100-presented-at-ham-fair-2026/), [DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)).
+2. **The IC-7110 is not shipping yet.** Icom unveiled it in August 2026 as the successor to the IC-7100. DX Engineering is taking reservations at \$1,899.99, with an estimated ship date of February 4, 2027 ([cq.sk](https://cq.sk/en/icom-ic-7110-successor-ic-7100-presented-at-ham-fair-2026/), [DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)).
     - **What to confirm:** the final specifications, and whether it has a built-in LAN port. Ask Icom America.
     - **Where it matters:** if there is no LAN port, a station computer has to share the radio over the Internet.
 :::
@@ -71,7 +71,7 @@ The station turns a one-week camp experience into a year-round one, and reaches 
 ## 3. Need
 
 - **Merit badges are a one-week spark.** The Radio merit badge introduces amateur radio, but camp ends after one week ([Camp Cedars 2027 dates](https://campcedars.org/)), and Scouts lose access when they leave. ARRL calls Scouting one of amateur radio's main youth pipelines ([ARRL: Amateur Radio and Scouting](https://www.arrl.org/amateur-radio-and-scouting)).
-- **New licensees often can't put up antennas.** Many families live in apartments or neighborhoods with homeowners' association rules, and an HF station costs over $1,500 before antennas. Shared remote stations solve this; that is why ARDC funded the [Gator ARC remote station](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/) and [Thanet's remote HF station](https://www.ardc.net/?p=10796). Thanet's station promises young operators "free, supervised access to HF."
+- **New licensees often can't put up antennas.** Many families live in apartments or neighborhoods with homeowners' association rules, and an HF station costs over \$1,500 before antennas. Shared remote stations solve this; that is why ARDC funded the [Gator ARC remote station](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/) and [Thanet's remote HF station](https://www.ardc.net/?p=10796). Thanet's station promises young operators "free, supervised access to HF."
 - **Rural camp, metro families.** Camp Cedars is in rural Saunders County. Its campers come from the Omaha metro, eastern Nebraska and western Iowa ([Mid-America Council](https://en.wikipedia.org/wiki/Mid-America_Council)). One Internet-connected station can serve all of them.
 - **Until now there was no place to put it.** The new building with good Internet removes the main obstacle.
 
@@ -164,32 +164,36 @@ ARDC's review takes 60–120 days ([ARDC: Apply for a Grant](https://www.ardc.ne
 ARDC asks for itemized major costs, with contingency and indirect costs together capped at **20%** ([ARDC: Grant Application Instructions](https://www.ardc.net/apply/grant-application-instructions/)).
 
 | Item | Qty | Estimate |
-|-------------------------------------------------------------------------------|-----------:|-------------------:|
-| Icom IC-7300MK2 (list price at launch was about $1,499.95) ([dealer post](https://groups.google.com/a/hamclub.org/g/tarc/c/EaBiszt0k0w)) | 1 | $1,500 |
-| Icom IC-7110 ([DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)) | 1 | $1,900 |
-| Icom RS-BA1 V2 remote software, or $0 if wfview is used | 1 | $100 |
-| 30 A regulated power supplies | 2 | $320 |
-| UPS (1500 VA) and surge protection | 1 | $300 |
-| Remote power switch (network-controlled) | 1 | $150 |
-| Router/firewall with VPN | 1 | $250 |
-| Station mini-PC, monitor, keyboard (logging, digital modes, remote server for the IC-7110 if needed) | 1 | $750 |
-| Classroom display for the merit badge class | 1 | $350 |
-| Headsets with boom microphones | 2 | $250 |
-| HF antenna (multiband wire or vertical) plus mast hardware | 1 | $700 |
-| Remote automatic antenna tuner (the IC-7110 has no built-in tuner) | 1 | $400 |
-| VHF/UHF dual-band base antenna and mount | 1 | $200 |
-| Low-loss coax (about 250 ft) and connectors | 1 | $650 |
-| Lightning arrestors, single-point ground panel, ground rods | 1 | $750 |
-| Remote antenna switch | 1 | $300 |
-| Remote-service and reservation fees (3 years, estimated) | 1 | $600 |
-| Printed operating guides, merit badge and license-class materials | 1 | $400 |
-| **Subtotal** | | **$9,870** |
-| Contingency (10%) | | $990 |
-| **Request (rounded)** | | **about $10,900** |
+|-------------------------------------------------------------------------------|-----------:|--------------------:|
+| Icom IC-7300MK2 (list price at launch was about \$1,499.95) ([dealer post](https://groups.google.com/a/hamclub.org/g/tarc/c/EaBiszt0k0w)) | 1 | \$1,500 |
+| Icom IC-7110 ([DX Engineering](https://www.dxengineering.com/part/icom/ic-7110/8966973)) | 1 | \$1,900 |
+| Icom RS-BA1 V2 remote software, or \$0 if wfview is used | 1 | \$100 |
+| 30 A regulated power supplies | 2 | \$320 |
+| UPS (1500 VA) and surge protection | 1 | \$300 |
+| Remote power switch (network-controlled) | 1 | \$150 |
+| Router/firewall with VPN | 1 | \$250 |
+| Station mini-PC, monitor, keyboard (logging, digital modes, remote server for the IC-7110 if needed) | 1 | \$750 |
+| Classroom display for the merit badge class | 1 | \$350 |
+| Headsets with boom microphones | 2 | \$250 |
+| HF antenna (multiband wire or vertical) plus mast hardware | 1 | \$700 |
+| Remote automatic antenna tuner (the IC-7110 has no built-in tuner) | 1 | \$400 |
+| VHF/UHF dual-band base antenna and mount | 1 | \$200 |
+| Low-loss coax (about 250 ft) and connectors | 1 | \$650 |
+| Lightning arrestors, single-point ground panel, ground rods | 1 | \$750 |
+| Remote antenna switch | 1 | \$300 |
+| Remote-service and reservation fees (3 years, estimated) | 1 | \$600 |
+| Printed operating guides, merit badge and license-class materials | 1 | \$400 |
+| **Subtotal** | | **\$9,870** |
+| Contingency (10%) | | \$990 |
+| **Request (rounded)** | | **about \$10,900** |
+
+::: {.callout-tip title="Final request: \$12,177"}
+The [proposal in ARDC's required format](official-ardc-grant-proposal-in-required-format.qmd) uses ARDC's budget categories. It adds an allowance for shipping and sales tax, volunteer travel and flyers, which brings the request to **\$12,177**. A [budget spreadsheet](ardc-camp-cedars-budget.csv) is also available.
+:::
 
 **What changes the total:**
 
-- **Tower:** if the camp cannot supply a mast or tower, add **$1,500–$4,000**. Mataguay's grant included a crank-up tower and beam ([ARDC](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/)). That gives the upper range of **$12,500+**.
+- **Tower:** if the camp cannot supply a mast or tower, add **\$1,500–\$4,000**. Mataguay's grant included a crank-up tower and beam ([ARDC](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/)). That gives the upper range of **\$12,500+**.
 - **Prices:** check every price against a dealer quote before submitting.
 
 **In-kind contributions** are not part of the request. List them in the application to show local commitment:
@@ -211,19 +215,19 @@ ARDC has funded Scout radio stations, remote-operable stations and youth-access 
 
 | Grant | Year | Amount | Why it matters here |
 |------------------------------------------------|-------|-------:|------------------------------------------------|
-| [Mataguay Scout Ranch HF Radio Tower/Optibeam](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/) (San Diego-Imperial Council) | Mar 2026 | $15,048 | A **Scout camp** HF station for summer camp and year-round use. The council plans to make it remotely shareable. Same model, same kind of applicant. |
-| [WB6BSA Radio Shack and Workshop for the Internet Age](https://ardc.net/?p=4911) (Camp Balboa) | Feb 2023 | $29,290 | A Scout station with transceivers that can be **operated over the Internet**, for the Radio, Programming and Electronics merit badges. |
-| [Remote HF Station for Education and Youth Engagement](https://www.ardc.net/?p=10796) (Thanet, UK) | Aug 2025 | $34,169 | A **remote** HF station giving young people "free, supervised access to HF" without antennas at home. |
-| [Gator ARC Remote Station Project](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/) (Univ. of Florida) | Sep 2022 | $12,700 | A fully **remote** club station with lightning protection, shared by students and alumni. |
-| [Amateur Radio in Boy Scouts](https://www.ardc.net/apply/grants/2022-grants/grant-amateur-radio-in-boy-scouts/) (Radio Scouting, Inc., WB4SA) | Apr 2022 | $8,000 | Supports the **Radio merit badge** in a council program that reaches over 10,000 youth a year. |
-| [Upgrading ICOM 735 for Scout Programs](https://www.ardc.net/?p=9691) (Alameda Sea Scouts) | Mar 2025 | $7,000 | A modern station plus **Internet access** for merit badge teaching. |
-| [K2BSA Operations, 2023 National Jamboree](https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/) | 2022 | $31,683 | ARDC supports Scouting radio at the national level as well. |
-| [North Middle School HF Station](https://www.ardc.net/?p=6411) (Joplin, MO) | Nov 2023 | $4,500 | A small youth station grant in the Midwest with measurable results: 1,500+ contacts. |
-| [Radio Scouting International](https://ardc.net/?p=6404) (Manila Council) | Nov 2023 | $85,320 | Scout radio combined with **Internet connectivity** and community access. |
+| [Mataguay Scout Ranch HF Radio Tower/Optibeam](https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/) (San Diego-Imperial Council) | Mar 2026 | \$15,048 | A **Scout camp** HF station for summer camp and year-round use. The council plans to make it remotely shareable. Same model, same kind of applicant. |
+| [WB6BSA Radio Shack and Workshop for the Internet Age](https://ardc.net/?p=4911) (Camp Balboa) | Feb 2023 | \$29,290 | A Scout station with transceivers that can be **operated over the Internet**, for the Radio, Programming and Electronics merit badges. |
+| [Remote HF Station for Education and Youth Engagement](https://www.ardc.net/?p=10796) (Thanet, UK) | Aug 2025 | \$34,169 | A **remote** HF station giving young people "free, supervised access to HF" without antennas at home. |
+| [Gator ARC Remote Station Project](https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/) (Univ. of Florida) | Sep 2022 | \$12,700 | A fully **remote** club station with lightning protection, shared by students and alumni. |
+| [Amateur Radio in Boy Scouts](https://www.ardc.net/apply/grants/2022-grants/grant-amateur-radio-in-boy-scouts/) (Radio Scouting, Inc., WB4SA) | Apr 2022 | \$8,000 | Supports the **Radio merit badge** in a council program that reaches over 10,000 youth a year. |
+| [Upgrading ICOM 735 for Scout Programs](https://www.ardc.net/?p=9691) (Alameda Sea Scouts) | Mar 2025 | \$7,000 | A modern station plus **Internet access** for merit badge teaching. |
+| [K2BSA Operations, 2023 National Jamboree](https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/) | 2022 | \$31,683 | ARDC supports Scouting radio at the national level as well. |
+| [North Middle School HF Station](https://www.ardc.net/?p=6411) (Joplin, MO) | Nov 2023 | \$4,500 | A small youth station grant in the Midwest with measurable results: 1,500+ contacts. |
+| [Radio Scouting International](https://ardc.net/?p=6404) (Manila Council) | Nov 2023 | \$85,320 | Scout radio combined with **Internet connectivity** and community access. |
 
 **A non-ARDC precedent from the same idea:** the Barnstable ARC received an ARRL Foundation club grant to build a **remotely operable** station at Camp Greenough, a Scout camp in Massachusetts ([ARRL Eastern Massachusetts](https://ema.arrl.org/?p=28212), [ARRL New England Division](https://nediv.arrl.org/?p=6248)).
 
-**Our request is in line with these grants:** at about $10,900–$12,500 it sits below Mataguay ($15,048) and WB6BSA ($29,290). It adds what neither of those yet offers: **reservation-based remote access for Scouts and their families from home**.
+**Our request is in line with these grants:** at about \$10,900–\$12,500 it sits below Mataguay (\$15,048) and WB6BSA (\$29,290). It adds what neither of those yet offers: **reservation-based remote access for Scouts and their families from home**.
 
 # Part B: Why this proposal fits ARDC
 
@@ -308,15 +312,15 @@ ARDC asks for letters of support ([ARDC: Grant Application Instructions](https:/
 
 1. ARDC. "Apply for a Grant." <https://www.ardc.net/apply/>
 2. ARDC. "Grant Application Instructions." <https://www.ardc.net/apply/grant-application-instructions/>
-3. ARDC. "Grant: Mataguay Scout Ranch HF Radio Tower/Optibeam Implementation." March 2026, $15,048. <https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/>
-4. ARDC. "Grant: WB6BSA Radio Shack and Workshop for the Internet Age." February 2023, $29,290. <https://ardc.net/?p=4911>
-5. ARDC. "Grant: Remote HF Station for Education and Youth Engagement." August 2025, $34,169. <https://www.ardc.net/?p=10796>
-6. ARDC. "Gator Amateur Radio Club's Remote Station Project." September 2022, $12,700. <https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/>
-7. ARDC. "Grant: Amateur Radio in Boy Scouts." April 2022, $8,000. <https://www.ardc.net/apply/grants/2022-grants/grant-amateur-radio-in-boy-scouts/>
-8. ARDC. "Grant: Enhancing STEM Education on the High Seas: Upgrading ICOM 735 for Scout Programs." March 2025, $7,000. <https://www.ardc.net/?p=9691>
-9. ARDC. "Grant: K2BSA Operations 2023 National Jamboree." 2022, $31,683. <https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/>
-10. ARDC. "Grant: North Middle School HF Station." November 2023, $4,500. <https://www.ardc.net/?p=6411>
-11. ARDC. "Grant: Radio Scouting International." November 2023, $85,320. <https://ardc.net/?p=6404>
+3. ARDC. "Grant: Mataguay Scout Ranch HF Radio Tower/Optibeam Implementation." March 2026, \$15,048. <https://www.ardc.net/apply/grants/2026-grants/grant-mataguay-scout-ranch-hf-radio-tower-optibeam-implementation/>
+4. ARDC. "Grant: WB6BSA Radio Shack and Workshop for the Internet Age." February 2023, \$29,290. <https://ardc.net/?p=4911>
+5. ARDC. "Grant: Remote HF Station for Education and Youth Engagement." August 2025, \$34,169. <https://www.ardc.net/?p=10796>
+6. ARDC. "Gator Amateur Radio Club's Remote Station Project." September 2022, \$12,700. <https://www.ardc.net/apply/grants/2022-grants/gator-amateur-radio-clubs-remote-station-project/>
+7. ARDC. "Grant: Amateur Radio in Boy Scouts." April 2022, \$8,000. <https://www.ardc.net/apply/grants/2022-grants/grant-amateur-radio-in-boy-scouts/>
+8. ARDC. "Grant: Enhancing STEM Education on the High Seas: Upgrading ICOM 735 for Scout Programs." March 2025, \$7,000. <https://www.ardc.net/?p=9691>
+9. ARDC. "Grant: K2BSA Operations 2023 National Jamboree." 2022, \$31,683. <https://www.ardc.net/apply/grants/2022-grants/grant-k2bsa-operations-2023-national-jamboree/>
+10. ARDC. "Grant: North Middle School HF Station." November 2023, \$4,500. <https://www.ardc.net/?p=6411>
+11. ARDC. "Grant: Radio Scouting International." November 2023, \$85,320. <https://ardc.net/?p=6404>
 12. ARRL Eastern Massachusetts. "Barnstable ARC Awarded ARRL Club Grant to Develop Amateur Radio Program at Boy Scout Camp." <https://ema.arrl.org/?p=28212>
 13. ARRL New England Division. "Barnstable Club (BARC) Builds Amateur Radio Station for Scouts at Camp Greenough." <https://nediv.arrl.org/?p=6248>
 14. ARRL. "Amateur Radio and Scouting." <https://www.arrl.org/amateur-radio-and-scouting>

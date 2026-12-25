@@ -1,0 +1,37 @@
+---
+title: "ARDC Grant Proposal: Camp Cedars Shared Radio Station"
+subtitle: "In ARDC's application format: learn at camp, keep operating from home"
+description: "The Camp Cedars proposal arranged under ARDC's application questions, with budget spreadsheet and letters-of-support list, ready to fill in and submit."
+date: 2026-12-24
+author: "Mid-America Council, Scouting America, with the Bellevue Amateur Radio Club (W0WYV) [submission draft]"
+resources:
+  - ardc-camp-cedars-budget.csv
+format:
+  html: default
+  typst:
+    papersize: us-letter
+    toc: true
+    toc-depth: 2
+    margin:
+      left: 0.95in
+      right: 0.8in
+      y: 0.8in
+    fontsize: 10.5pt
+    include-in-header:
+      text: |
+        #set page(background: {
+          place(left + top, rect(width: 0.42in, height: 100%, fill: rgb("#7a1f2b")))
+          place(left + top, dx: 0.42in, rect(width: 0.05in, height: 100%, fill: rgb("#2f7d6d")))
+          place(left + horizon, dx: 0.12in, rotate(-90deg, reflow: true, text(fill: white, size: 8.5pt, tracking: 1.5pt, weight: "bold")[BARC · W0WYV · GROWING ACTIVE & YOUNGER MEMBERSHIP]))
+        })
+        #show heading: set text(fill: rgb("#7a1f2b"))
+        #show link: set text(fill: rgb("#7a1f2b"))
+---
+
+::: {.content-visible when-format="html"}
+[<i class='bi bi-file-earmark-pdf'></i> Download as PDF](official-ardc-grant-proposal-in-required-format.pdf){.btn .btn-primary .btn-sm .mb-3}
+[<i class='bi bi-filetype-csv'></i> Budget spreadsheet (CSV)](ardc-camp-cedars-budget.csv){.btn .btn-outline-primary .btn-sm .mb-3}
+[<i class='bi bi-journal-text'></i> Working draft with strategy notes](grant-camp-cedars.qmd){.btn .btn-outline-secondary .btn-sm .mb-3}
+:::
+
+{{< include _partials/_official.qmd >}}
